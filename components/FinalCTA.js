@@ -1,128 +1,134 @@
 import styled from "styled-components";
+import { FaInstagram } from "react-icons/fa";
 
-const FinalCTA = () => {
-	return (
-		<Section id="kontakt">
-			<Inner>
-				<TextCol>
-					<Eyebrow>Kontakt</Eyebrow>
-					<Heading>Lass uns reden.</Heading>
-					<Sub>
-						Du hast ein Projekt, eine Idee oder einfach Lust auf ein Gespräch?
-						Ich freue mich drauf.
-					</Sub>
-				</TextCol>
-				<CTACol>
-					<PrimaryBtn
-						href="https://calendar.app.google/ZeDaDauE5puu3inf6"
-						target="_blank"
-						rel="noopener noreferrer"
-					>
-						Termin vereinbaren →
-					</PrimaryBtn>
-				</CTACol>
-			</Inner>
-		</Section>
-	);
-};
+const CALENDAR = "https://calendar.app.google/ZeDaDauE5puu3inf6";
+const MAIL = "hallo@dennisbuchwald.de";
+
+const FinalCTA = () => (
+	<Section id="kontakt">
+		<Inner>
+			<Heading>Lass uns reden.</Heading>
+			<Sub>
+				Projekt, Vortrag, Interview oder ein Kaffee in Heilbronn: Buch dir direkt
+				einen Termin oder schreib mir.
+			</Sub>
+			<Actions>
+				<Primary href={CALENDAR} target="_blank" rel="noopener noreferrer">
+					Termin vereinbaren
+				</Primary>
+				<Secondary href={`mailto:${MAIL}`}>{MAIL}</Secondary>
+				<Secondary
+					href="https://www.instagram.com/dennisbuchwald/"
+					target="_blank"
+					rel="noopener noreferrer"
+				>
+					<FaInstagram aria-hidden="true" /> Instagram
+				</Secondary>
+			</Actions>
+		</Inner>
+	</Section>
+);
 
 export default FinalCTA;
 
 const Section = styled.section`
-	width: 100%;
-	padding: 6rem 4rem;
+	padding: 0 24px 128px;
+	scroll-margin-top: 96px;
 
 	@media (max-width: 768px) {
-		padding: 4rem 1.5rem;
+		padding: 0 16px 88px;
 	}
 `;
 
 const Inner = styled.div`
-	max-width: 1200px;
+	position: relative;
+	max-width: 1120px;
 	margin: 0 auto;
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 3rem;
+	padding: 88px 64px;
+	border-radius: 32px;
+	background: #111114;
+	color: #fff;
+	overflow: hidden;
+
+	/* Brand gradient as a thin accent line only. */
+	&::before {
+		content: "";
+		position: absolute;
+		left: 64px;
+		right: 64px;
+		top: 0;
+		height: 2px;
+		background: linear-gradient(90deg, #ea2b1f, #ff3c6f, #ff4fdd, #7e56ff, #00b2ff);
+	}
 
 	@media (max-width: 768px) {
-		flex-direction: column;
-		align-items: flex-start;
-		gap: 2rem;
+		padding: 56px 28px;
+		border-radius: 24px;
+
+		&::before {
+			left: 28px;
+			right: 28px;
+		}
 	}
-`;
-
-const TextCol = styled.div`
-	display: flex;
-	flex-direction: column;
-	gap: 0.75rem;
-	flex: 1;
-`;
-
-const Eyebrow = styled.span`
-	display: inline-block;
-	padding: 0.28rem 0.85rem;
-	font-size: 0.75rem;
-	font-weight: 600;
-	text-transform: uppercase;
-	letter-spacing: 0.12em;
-	color: #fff;
-	border-radius: 999px;
-	background:
-		linear-gradient(${(props) => props.theme.bg}, ${(props) => props.theme.bg})
-			padding-box,
-		linear-gradient(135deg, #ea2b1f, #ff3c6f, #ff4fdd, #7e56ff, #00b2ff)
-			border-box;
-	border: 1px solid transparent;
-	align-self: flex-start;
 `;
 
 const Heading = styled.h2`
-	font-size: 3.5rem;
-	font-weight: 700;
-	color: ${(props) => props.theme.text};
-	line-height: 1.1;
 	margin: 0;
-
-	@media (max-width: 768px) {
-		font-size: 2.5rem;
-	}
+	font-size: clamp(40px, 6vw, 80px);
+	font-weight: 600;
+	line-height: 1;
+	letter-spacing: -0.045em;
+	color: #fff;
 `;
 
 const Sub = styled.p`
-	font-size: 1.1rem;
-	line-height: 1.7;
-	color: ${(props) => props.theme.textSecondary};
-	max-width: 440px;
-	margin: 0;
+	margin: 24px 0 0;
+	max-width: 560px;
+	font-size: clamp(17px, 1.5vw, 19px);
+	line-height: 1.6;
+	color: rgba(255, 255, 255, 0.72);
 `;
 
-const CTACol = styled.div`
-	flex-shrink: 0;
+const Actions = styled.div`
+	margin-top: 40px;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
 `;
 
-const PrimaryBtn = styled.a`
+const base = `
 	display: inline-flex;
 	align-items: center;
-	padding: 1rem 2.5rem;
-	background: linear-gradient(
-		135deg,
-		#ea2b1f,
-		#ff3c6f,
-		#ff4fdd,
-		#7e56ff,
-		#00b2ff
-	);
-	color: #fff;
-	font-size: 1.05rem;
-	font-weight: 700;
+	gap: 8px;
+	height: 50px;
+	padding: 0 24px;
 	border-radius: 999px;
+	font-size: 16px;
+	font-weight: 600;
 	text-decoration: none;
-	white-space: nowrap;
-	transition: all 0.25s ease;
+	transition: transform 0.15s ease, background 0.15s ease;
+
+	&:active {
+		transform: scale(0.97);
+	}
+`;
+
+const Primary = styled.a`
+	${base}
+	background: #fff;
+	color: #111114;
 
 	&:hover {
-		transform: translateY(-2px);
-		box-shadow: 0 8px 30px rgba(126, 86, 255, 0.3);
+		background: #ececf1;
+	}
+`;
+
+const Secondary = styled.a`
+	${base}
+	color: #fff;
+	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22);
+
+	&:hover {
+		background: rgba(255, 255, 255, 0.08);
 	}
 `;

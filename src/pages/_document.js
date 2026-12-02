@@ -26,7 +26,15 @@ export default class MyDocument extends Document {
 	render() {
 		return (
 			<Html lang="de">
-				<Head />
+				<Head>
+					<link
+						rel="preload"
+						href="/font/Inter.woff2"
+						as="font"
+						type="font/woff2"
+						crossOrigin="anonymous"
+					/>
+				</Head>
 				<body>
 					<Main />
 					<NextScript />

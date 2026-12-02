@@ -21,3 +21,13 @@
   font-style: normal;
   font-display: swap;
 }
+
+/* Metric-matched fallback so text does not reflow when Inter arrives. */
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Arial");
+  size-adjust: 107.12%;
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+}

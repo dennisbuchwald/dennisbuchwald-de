@@ -7,6 +7,7 @@ const SITE_URL = "https://www.dennisbuchwald.de";
 const GlobalStyle = createGlobalStyle`
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 96px;
   }
 
   *, *::before, *::after {
@@ -14,7 +15,7 @@ const GlobalStyle = createGlobalStyle`
   }
 
   body {
-    font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    font-family: "Inter", "Inter Fallback", -apple-system, BlinkMacSystemFont, "Segoe UI",
       "Roboto", "Helvetica Neue", sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -25,74 +26,87 @@ const GlobalStyle = createGlobalStyle`
     flex-direction: column;
     margin: 0;
     padding: 0;
-    background-color: #0a0a0a;
-    color: #f0f0f0;
+    background-color: #fbfbfd;
+    color: #111114;
+    font-feature-settings: "cv11", "ss01";
   }
 
   #__next {
     max-width: 100%;
-    overflow-x: hidden;
+    overflow-x: clip;
     flex-grow: 1;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Aspekta", -apple-system, BlinkMacSystemFont, "Segoe UI",
-      "Roboto", "Helvetica Neue", sans-serif;
-    font-weight: 800;
+    font-family: "Inter", "Inter Fallback", -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
   }
 
   ::selection {
-    background-color: rgba(126, 86, 255, 0.35);
-    color: #fff;
+    background-color: rgba(126, 86, 255, 0.22);
+    color: #111114;
   }
 
-  ::-webkit-scrollbar {
-    width: 8px;
+  :focus-visible {
+    outline: 2px solid #6d45f5;
+    outline-offset: 3px;
   }
 
-  ::-webkit-scrollbar-track {
-    background: #0a0a0a;
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
   }
 
-  ::-webkit-scrollbar-thumb {
-    background: #333;
-    border-radius: 4px;
-  }
-
-  ::-webkit-scrollbar-thumb:hover {
-    background: #555;
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
   }
 `;
 
+// Light theme. Components read these tokens; the legacy names stay for older code.
 const theme = {
-	bg: "#0a0a0a",
-	bgElevated: "#111113",
-	bgCard: "rgba(255, 255, 255, 0.05)",
-	bgCardHover: "rgba(255, 255, 255, 0.08)",
-	borderCard: "rgba(255, 255, 255, 0.1)",
-	borderCardHover: "rgba(126, 86, 255, 0.4)",
+	bg: "#fbfbfd",
+	bgElevated: "#ffffff",
+	bgCard: "#ffffff",
+	bgCardHover: "#ffffff",
+	borderCard: "rgba(17, 17, 24, 0.08)",
+	borderCardHover: "rgba(126, 86, 255, 0.35)",
 
-	accent: "#7e56ff",
-	accentHover: "#9b7aff",
-	accentGlow: "rgba(126, 86, 255, 0.15)",
+	accent: "#6d45f5",
+	accentHover: "#5a33e0",
+	accentGlow: "rgba(126, 86, 255, 0.1)",
 
 	gradient:
 		"linear-gradient(135deg, #ea2b1f, #ff3c6f, #ff4fdd, #7e56ff, #00b2ff)",
-	gradientGlow: "rgba(126, 86, 255, 0.2)",
+	gradientGlow: "rgba(126, 86, 255, 0.15)",
 
-	text: "#f0f0f0",
-	textSecondary: "#a1a1aa",
-	textMuted: "#71717a",
+	text: "#111114",
+	textSecondary: "#4f4f58",
+	textMuted: "#6e6e78",
 
 	// Legacy compat
-	primaryColor: "#0a0a0a",
-	secondaryColor: "#111113",
-	accentColor: "#7e56ff",
-	textColor: "#f0f0f0",
+	primaryColor: "#fbfbfd",
+	secondaryColor: "#ffffff",
+	accentColor: "#6d45f5",
+	textColor: "#111114",
 	buttonTextColor: "#fff",
-	cardTextColor: "#f0f0f0",
-	cardBgColor: "rgba(255, 255, 255, 0.05)",
-	textColorDark: "#a1a1aa",
+	cardTextColor: "#111114",
+	cardBgColor: "#ffffff",
+	textColorDark: "#4f4f58",
 };
 
 function MyApp({ Component, pageProps }) {
