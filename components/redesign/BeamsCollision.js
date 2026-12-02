@@ -6,12 +6,16 @@ import styled, { css, keyframes } from "styled-components";
 // animation library is needed. Brand colours; hidden with reduced motion.
 const BEAMS = [
 	{ x: 4, h: 56, fall: 7, wait: 3, delay: 2, c: "#ea2b1f" },
-	{ x: 15, h: 24, fall: 7, wait: 7, delay: 0, c: "#ff3c6f" },
-	{ x: 29, h: 56, fall: 5, wait: 14, delay: 4, c: "#ff4fdd" },
-	{ x: 43, h: 56, fall: 3, wait: 3, delay: 4, c: "#7e56ff" },
-	{ x: 57, h: 80, fall: 11, wait: 2, delay: 0, c: "#00b2ff" },
-	{ x: 71, h: 48, fall: 4, wait: 2, delay: 1, c: "#ff3c6f" },
-	{ x: 85, h: 24, fall: 6, wait: 4, delay: 2, c: "#7e56ff" },
+	{ x: 11, h: 32, fall: 9, wait: 5, delay: 5, c: "#00b2ff" },
+	{ x: 19, h: 24, fall: 7, wait: 7, delay: 0, c: "#ff3c6f" },
+	{ x: 29, h: 56, fall: 5, wait: 10, delay: 4, c: "#ff4fdd" },
+	{ x: 37, h: 40, fall: 6, wait: 6, delay: 1, c: "#ea2b1f" },
+	{ x: 46, h: 56, fall: 3, wait: 3, delay: 4, c: "#7e56ff" },
+	{ x: 55, h: 80, fall: 11, wait: 2, delay: 0, c: "#00b2ff" },
+	{ x: 64, h: 32, fall: 5, wait: 8, delay: 6, c: "#ff4fdd" },
+	{ x: 72, h: 48, fall: 4, wait: 2, delay: 1, c: "#ff3c6f" },
+	{ x: 81, h: 24, fall: 6, wait: 4, delay: 2, c: "#7e56ff" },
+	{ x: 89, h: 64, fall: 9, wait: 3, delay: 7, c: "#ea2b1f" },
 	{ x: 96, h: 56, fall: 8, wait: 5, delay: 3, c: "#ff4fdd" },
 ];
 
@@ -88,7 +92,7 @@ const Wrap = styled.div`
 	z-index: -1;
 	overflow: hidden;
 	pointer-events: none;
-	background: linear-gradient(to bottom, #fbfbfd, #f1f0f6);
+	background: linear-gradient(to bottom, #fbfbfd, #f4f3f8 80%, #fbfbfd);
 
 	@media (prefers-reduced-motion: reduce) {
 		& > div {
@@ -101,7 +105,8 @@ const Beam = styled.span`
 	--h: ${(p) => p.$b.h}px;
 	position: absolute;
 	left: ${(p) => p.$b.x}%;
-	width: 1.5px;
+	width: 2px;
+	margin-left: -1px;
 	height: var(--h);
 	border-radius: 999px;
 	background: linear-gradient(to top, ${(p) => p.$b.c}, ${(p) => p.$b.c}88 45%, transparent);
@@ -149,7 +154,8 @@ const Spark = styled.span`
 const Floor = styled.span`
 	position: absolute;
 	inset: auto 0 0;
-	height: 1px;
-	background: rgba(34, 42, 53, 0.06);
-	box-shadow: 0 0 24px rgba(34, 42, 53, 0.06), 0 16px 68px rgba(47, 48, 55, 0.05);
+	height: 120px;
+	background: linear-gradient(to bottom, rgba(126, 86, 255, 0), rgba(126, 86, 255, 0.05) 70%, rgba(255, 79, 221, 0.06));
+	-webkit-mask-image: linear-gradient(to right, transparent, #000 15%, #000 85%, transparent);
+	mask-image: linear-gradient(to right, transparent, #000 15%, #000 85%, transparent);
 `;

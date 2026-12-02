@@ -1,8 +1,7 @@
 import styled, { keyframes } from "styled-components";
 import { FaInstagram } from "react-icons/fa";
-import LiquidGlass from "../ui/LiquidGlass";
 import BeamsCollision from "./BeamsCollision";
-import { Chip, Nowrap, Primary, Secondary } from "./ChipHero";
+import { Chip, Nowrap, Primary } from "./ChipHero";
 
 const CALENDAR = "https://calendar.app.google/ZeDaDauE5puu3inf6";
 const INSTAGRAM = "https://www.instagram.com/dennisbuchwald/";
@@ -25,11 +24,9 @@ const RibbonHero = () => {
 				<Primary href={CALENDAR} target="_blank" rel="noopener noreferrer">
 					Lass uns reden
 				</Primary>
-				<LiquidGlass radius={999} tint={0.35} scale={30} bevelDepth={12}>
-					<Secondary href={INSTAGRAM} target="_blank" rel="noopener noreferrer">
-						<FaInstagram aria-hidden="true" /> Folg mir auf Instagram
-					</Secondary>
-				</LiquidGlass>
+				<Outline href={INSTAGRAM} target="_blank" rel="noopener noreferrer">
+					<FaInstagram aria-hidden="true" /> Folg mir auf Instagram
+				</Outline>
 			</Actions>
 		</Content>
 	</Hero>
@@ -47,12 +44,16 @@ const Hero = styled.section`
 	position: relative;
 	isolation: isolate;
 	overflow: hidden;
-	padding: 180px 24px 170px;
+	min-height: min(92svh, 980px);
+	display: flex;
+	align-items: center;
+	padding: 140px 24px 120px;
 	text-align: center;
 	background: #fbfbfd;
 
 	@media (max-width: 768px) {
-		padding: 120px 20px 140px;
+		min-height: 92svh;
+		padding: 120px 20px 120px;
 	}
 `;
 
@@ -98,5 +99,24 @@ const Actions = styled.div`
 	animation: ${fade} 0.7s cubic-bezier(0.215, 0.61, 0.355, 1) 0.55s both;
 	@media (prefers-reduced-motion: reduce) {
 		animation: none;
+	}
+`;
+
+const Outline = styled.a`
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	height: 48px;
+	padding: 0 20px;
+	border-radius: 999px;
+	background: #fff;
+	color: #111;
+	font-size: 16px;
+	font-weight: 600;
+	text-decoration: none;
+	box-shadow: 0 0 0 1px rgba(17, 17, 20, 0.12), 0 1px 2px rgba(17, 17, 20, 0.06);
+	transition: box-shadow 0.15s ease;
+	&:hover {
+		box-shadow: 0 0 0 1px rgba(17, 17, 20, 0.28), 0 2px 6px rgba(17, 17, 20, 0.08);
 	}
 `;
