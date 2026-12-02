@@ -1,7 +1,7 @@
-import styled, { keyframes } from "styled-components";
+import styled from "styled-components";
 import { FaInstagram } from "react-icons/fa";
 import BeamsCollision from "./BeamsCollision";
-import { Chip, Nowrap, Primary } from "./ChipHero";
+import { Chip, Nowrap, Primary } from "./Chips";
 
 const CALENDAR = "https://calendar.app.google/ZeDaDauE5puu3inf6";
 const INSTAGRAM = "https://www.instagram.com/dennisbuchwald/";
@@ -34,11 +34,6 @@ const RibbonHero = () => {
 };
 
 export default RibbonHero;
-
-const fade = keyframes`
-	from { opacity: 0; transform: translateY(10px); }
-	to { opacity: 1; transform: none; }
-`;
 
 const Hero = styled.section`
 	position: relative;
@@ -83,10 +78,6 @@ const Lead = styled.p`
 	font-size: clamp(17px, 1.5vw, 19px);
 	line-height: 1.6;
 	color: #4f4f58;
-	animation: ${fade} 0.7s cubic-bezier(0.215, 0.61, 0.355, 1) 0.45s both;
-	@media (prefers-reduced-motion: reduce) {
-		animation: none;
-	}
 `;
 
 const Actions = styled.div`
@@ -96,10 +87,6 @@ const Actions = styled.div`
 	justify-content: center;
 	gap: 8px;
 	flex-wrap: wrap;
-	animation: ${fade} 0.7s cubic-bezier(0.215, 0.61, 0.355, 1) 0.55s both;
-	@media (prefers-reduced-motion: reduce) {
-		animation: none;
-	}
 `;
 
 const Outline = styled.a`

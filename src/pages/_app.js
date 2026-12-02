@@ -116,9 +116,12 @@ function MyApp({ Component, pageProps }) {
 			<Head>
 				<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 				<meta property="og:type" content="website" />
-				<meta property="og:image" content={`${SITE_URL}/profilbild.webp`} />
+				<meta property="og:image" content={`${SITE_URL}/og.jpg`} />
+				<meta property="og:image:width" content="1200" />
+				<meta property="og:image:height" content="630" />
+				<meta property="og:image:alt" content="Dennis Buchwald, Gründer von dbw media und buchwald.digital in Heilbronn" />
 				<meta name="twitter:card" content="summary_large_image" />
-				<meta name="twitter:image" content={`${SITE_URL}/profilbild.webp`} />
+				<meta name="twitter:image" content={`${SITE_URL}/og.jpg`} />
 				<link rel="icon" href="/icon.png" />
 			</Head>
 			<Component {...pageProps} />
