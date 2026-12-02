@@ -1,7 +1,6 @@
 import styled from "styled-components";
 import { FaInstagram } from "react-icons/fa";
-import LiquidGlass from "./ui/LiquidGlass";
-import Ribbon from "./redesign/Ribbon";
+import BeamsCollision from "./redesign/BeamsCollision";
 
 const CALENDAR = "https://calendar.app.google/ZeDaDauE5puu3inf6";
 const MAIL = "hallo@dennisbuchwald.de";
@@ -9,11 +8,8 @@ const MAIL = "hallo@dennisbuchwald.de";
 const FinalCTA = () => (
 	<Section id="kontakt">
 		<Stage>
-			<RibbonBox>
-				<Ribbon id="ribbon-cta" animate={false} />
-			</RibbonBox>
-			<LiquidGlass radius={32} tint={0.24} scale={70} bevelDepth={28} style={{ position: "relative" }}>
-				<Panel>
+			<Panel>
+				<BeamsCollision />
 					<Heading>Lass uns reden.</Heading>
 					<Sub>
 						Du hast ein Projekt, suchst einen Speaker oder willst ein Interview?
@@ -32,8 +28,7 @@ const FinalCTA = () => (
 							<FaInstagram aria-hidden="true" /> Instagram
 						</Secondary>
 					</Actions>
-				</Panel>
-			</LiquidGlass>
+			</Panel>
 		</Stage>
 	</Section>
 );
@@ -56,24 +51,15 @@ const Stage = styled.div`
 	margin: 0 auto;
 `;
 
-// The ribbon runs behind the glass so the panel has something to refract.
-const RibbonBox = styled.div`
-	position: absolute;
-	z-index: -1;
-	inset: -80px -120px -80px 30%;
-	pointer-events: none;
-	-webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 60%, transparent 100%);
-	mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 60%, transparent 100%);
-
-	@media (max-width: 768px) {
-		inset: 40% -40px -60px -40px;
-	}
-`;
-
+// Bookend to the hero: the same falling beams, framed in a card.
 const Panel = styled.div`
-	padding: 88px 64px;
-	box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.7);
+	position: relative;
+	isolation: isolate;
+	overflow: hidden;
+	padding: 96px 64px;
 	border-radius: 32px;
+	text-align: center;
+	box-shadow: 0 0 0 1px rgba(17, 17, 20, 0.06), 0 24px 64px rgba(47, 48, 55, 0.06);
 
 	@media (max-width: 768px) {
 		padding: 48px 24px;
@@ -90,7 +76,7 @@ const Heading = styled.h2`
 `;
 
 const Sub = styled.p`
-	margin: 24px 0 0;
+	margin: 24px auto 0;
 	max-width: 540px;
 	font-size: clamp(17px, 1.5vw, 19px);
 	line-height: 1.6;
@@ -101,6 +87,7 @@ const Actions = styled.div`
 	margin-top: 40px;
 	display: flex;
 	flex-wrap: wrap;
+	justify-content: center;
 	gap: 10px;
 `;
 
@@ -114,7 +101,7 @@ const base = `
 	font-size: 16px;
 	font-weight: 600;
 	text-decoration: none;
-	transition: transform 0.15s ease, background 0.15s ease;
+	transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
 
 	&:active {
 		transform: scale(0.97);
@@ -134,10 +121,10 @@ const Primary = styled.a`
 const Secondary = styled.a`
 	${base}
 	color: #111114;
-	background: rgba(255, 255, 255, 0.55);
-	box-shadow: inset 0 0 0 1px rgba(17, 17, 24, 0.1);
+	background: #fff;
+	box-shadow: 0 0 0 1px rgba(17, 17, 20, 0.12), 0 1px 2px rgba(17, 17, 20, 0.06);
 
 	&:hover {
-		background: rgba(255, 255, 255, 0.85);
+		box-shadow: 0 0 0 1px rgba(17, 17, 20, 0.28), 0 2px 6px rgba(17, 17, 20, 0.08);
 	}
 `;
