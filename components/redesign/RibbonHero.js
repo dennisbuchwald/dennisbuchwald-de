@@ -1,27 +1,15 @@
-import { useRouter } from "next/router";
 import styled, { keyframes } from "styled-components";
 import { FaInstagram } from "react-icons/fa";
 import LiquidGlass from "../ui/LiquidGlass";
-import Ribbon from "./Ribbon";
 import { Chip, Nowrap, Primary, Secondary } from "./ChipHero";
 
 const CALENDAR = "https://calendar.app.google/ZeDaDauE5puu3inf6";
 const INSTAGRAM = "https://www.instagram.com/dennisbuchwald/";
 
-const VARIANTS = { a: "silk", b: "stripes", c: "veil", d: "lines", e: "whisper", f: "none" };
-
 const RibbonHero = () => {
-	// Temporary: ?hero=a|b|c|d to compare ribbon styles.
-	const { query } = useRouter();
-	const variant = VARIANTS[query.hero] || "whisper";
 	return (
 	<Hero>
 		<Content>
-			{variant !== "none" && (
-				<RibbonBox>
-					<Ribbon key={variant} variant={variant} />
-				</RibbonBox>
-			)}
 			<H1>
 				Ich bin <Nowrap><Chip id="dennis" order={0} />.</Nowrap> Ich führe{" "}
 				<Chip id="dbw" order={1} /> und <Chip id="bd" order={2} /> in Heilbronn.
@@ -54,39 +42,18 @@ const fade = keyframes`
 `;
 
 const Hero = styled.section`
-	position: relative;
-	isolation: isolate;
-	min-height: 80svh;
+	min-height: min(80svh, 760px);
 	display: flex;
 	align-items: center;
-	padding: 140px 24px 140px;
+	padding: 140px 24px 96px;
 	background: #fbfbfd;
 
 	@media (max-width: 768px) {
 		min-height: 0;
 		align-items: flex-start;
-		padding: 120px 20px 220px;
+		padding: 120px 20px 72px;
 	}
 `;
-
-// Anchored to the copy, so the veil always sits behind the buttons.
-const RibbonBox = styled.div`
-	position: absolute;
-	z-index: -1;
-	left: 50%;
-	width: 100vw;
-	transform: translateX(-50%);
-	bottom: -60px;
-	height: 400px;
-	pointer-events: none;
-	-webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22%, #000 82%, transparent 100%);
-	mask-image: linear-gradient(to bottom, transparent 0, #000 22%, #000 82%, transparent 100%);
-
-	@media (max-width: 768px) {
-		bottom: -90px;
-		height: 300px;
-	}
-`
 
 const Content = styled.div`
 	position: relative;
