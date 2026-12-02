@@ -46,7 +46,7 @@ const fade = keyframes`
 const Hero = styled.section`
 	position: relative;
 	isolation: isolate;
-	min-height: 75svh;
+	min-height: min(75svh, 780px);
 	display: flex;
 	align-items: center;
 	overflow: hidden;
