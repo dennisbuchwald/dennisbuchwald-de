@@ -164,4 +164,14 @@ export const LegalMain = styled.main`
 		font-size: 17px;
 		line-height: 1.7;
 	}
+	a {
+		color: #111114;
+		text-decoration: underline;
+		text-decoration-color: rgba(17, 17, 20, 0.25);
+		text-underline-offset: 3px;
+		transition: text-decoration-color 0.15s ease;
+	}
+	a:hover {
+		text-decoration-color: #111114;
+	}
 `;
