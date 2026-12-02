@@ -1,7 +1,7 @@
 import styled from "styled-components";
 import Head from "next/head";
 import GlassNav from "../../components/redesign/GlassNav";
-import ChipHero from "../../components/redesign/ChipHero";
+import RibbonHero from "../../components/redesign/RibbonHero";
 import {
 	About,
 	Firmen,
@@ -176,7 +176,7 @@ const Home = () => {
 			</Head>
 			<GlassNav />
 			<Main>
-				<ChipHero />
+				<RibbonHero />
 				<About />
 				<Firmen />
 				<Projekte />

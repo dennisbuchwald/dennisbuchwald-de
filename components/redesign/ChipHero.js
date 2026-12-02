@@ -25,7 +25,7 @@ const chips = {
 	wordcamp: { word: "WordCamp", badgeBg: "#21759b", mark: <FaWordpressSimple color="#fff" />, href: "#speaking" },
 };
 
-const Chip = ({ id, order }) => {
+export const Chip = ({ id, order }) => {
 	const c = chips[id];
 	const Tag = c.href ? "a" : "span";
 	const external = c.href && c.href.startsWith("http");
@@ -166,7 +166,7 @@ const H1 = styled.h1`
 	text-wrap: balance;
 `;
 
-const Nowrap = styled.span`
+export const Nowrap = styled.span`
 	white-space: nowrap;
 `;
 
@@ -257,7 +257,7 @@ const Actions = styled.div`
 	}
 `;
 
-const Primary = styled.a`
+export const Primary = styled.a`
 	display: inline-flex;
 	align-items: center;
 	height: 48px;
@@ -277,7 +277,7 @@ const Primary = styled.a`
 	}
 `;
 
-const Secondary = styled.a`
+export const Secondary = styled.a`
 	display: inline-flex;
 	align-items: center;
 	gap: 8px;

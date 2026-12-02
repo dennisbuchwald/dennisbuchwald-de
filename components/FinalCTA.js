@@ -9,8 +9,8 @@ const FinalCTA = () => (
 		<Inner>
 			<Heading>Lass uns reden.</Heading>
 			<Sub>
-				Projekt, Vortrag, Interview oder ein Kaffee in Heilbronn: Buch dir direkt
-				einen Termin oder schreib mir.
+				Du hast ein Projekt, suchst einen Speaker oder willst ein Interview? Buch
+				dir einen Termin oder schreib mir eine Mail.
 			</Sub>
 			<Actions>
 				<Primary href={CALENDAR} target="_blank" rel="noopener noreferrer">

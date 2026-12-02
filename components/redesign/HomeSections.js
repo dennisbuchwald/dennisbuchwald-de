@@ -12,39 +12,30 @@ export const About = () => (
 	<Section id="about">
 		<Inner>
 			<AboutGrid>
-				<Portrait>
-					<Image
-						src="/redesign/dennis-portrait.webp"
-						alt="Dennis Buchwald, Gründer von dbw media und buchwald.digital"
-						width={1200}
-						height={1499}
-						sizes="(max-width: 860px) 100vw, 460px"
-						style={{ width: "100%", height: "auto", display: "block" }}
-					/>
-				</Portrait>
 				<div>
-					<H2>Mit elf die erste Website. Heute ein eigenes Team.</H2>
+					<H2>Über mich</H2>
 					<Body>
 						<p>
-							Ich bin Dennis Buchwald, Unternehmer aus Heilbronn. Mit elf habe ich
-							meine erste Website gebaut. Heute führe ich{" "}
+							Meine erste Website habe ich mit elf gebaut und bin dabei geblieben.
+							Heute führe ich{" "}
 							<InlineChip icon="/redesign/dbw-herz.svg" href="https://dbw-media.de">
 								dbw media
-							</InlineChip>
-							, meine Digitalagentur, und{" "}
+							</InlineChip>{" "}
+							mit einem kleinen Team in Heilbronn.
+						</p>
+						<p>
+							Wir bauen Websites für Firmen aus der Region, vom Handwerksbetrieb bis
+							zum Immobilienmakler. Gut aussehen reicht mir dabei nicht. Eine
+							Website soll Anfragen, Bewerbungen oder Verkäufe bringen, sonst hat
+							sie ihren Job nicht gemacht.
+						</p>
+						<p>
+							Viele Kunden haben uns irgendwann auch nach Mails, Telefon und
+							Dateien gefragt. Dafür gibt es jetzt{" "}
 							<InlineChip badgeBg="#16131f" mark={<BdMark />} href="https://buchwald.digital/">
 								buchwald.digital
-							</InlineChip>{" "}
-							für alles, was im Büro einfach laufen muss.
-						</p>
-						<p>
-							Mein Anspruch an jedes Projekt: Eine Website ist der beste
-							Mitarbeiter im Team. Sie soll Anfragen, Bewerbungen oder Verkäufe
-							bringen, nicht nur gut aussehen.
-						</p>
-						<p>
-							Was ich in Kundenprojekten lerne, wird oft zum eigenen Produkt. So
-							sind Flinkform, die Immo Suite und e-mail-check.de entstanden.
+							</InlineChip>
+							.
 						</p>
 					</Body>
 					<Facts>
@@ -66,6 +57,16 @@ export const About = () => (
 						</div>
 					</Facts>
 				</div>
+				<Portrait>
+					<Image
+						src="/redesign/dennis-portrait.webp"
+						alt="Dennis Buchwald, Gründer von dbw media und buchwald.digital"
+						width={1200}
+						height={1499}
+						sizes="(max-width: 860px) 100vw, 460px"
+						style={{ width: "100%", height: "auto", display: "block" }}
+					/>
+				</Portrait>
 			</AboutGrid>
 		</Inner>
 	</Section>
@@ -73,7 +74,7 @@ export const About = () => (
 
 const AboutGrid = styled.div`
 	display: grid;
-	grid-template-columns: minmax(0, 460px) minmax(0, 1fr);
+	grid-template-columns: minmax(0, 1fr) minmax(0, 440px);
 	gap: 72px;
 	align-items: center;
 
@@ -91,6 +92,7 @@ const Portrait = styled.div`
 
 	@media (max-width: 860px) {
 		max-width: 420px;
+		order: -1;
 	}
 `;
 
@@ -137,7 +139,7 @@ const companies = [
 		logoH: 384,
 		width: 118,
 		kind: "Digitalagentur",
-		text: "Websites, Landingpages und Shops, die auf ein Ziel einzahlen: Anfragen, Bewerbungen, Verkäufe. Dazu SEO, Google- und Meta-Ads, Spotify Audio Ads und laufende Betreuung.",
+		text: "Websites, Landingpages und Onlineshops für Firmen aus der Region. Dazu SEO, Werbung auf Google, Meta und Spotify und die Betreuung danach.",
 		href: "https://dbw-media.de",
 		cta: "dbw-media.de",
 		extra: { href: "https://dbw-media.de/arbeiten/", label: "Kundenprojekte ansehen" },
@@ -148,8 +150,8 @@ const companies = [
 		logoW: 647,
 		logoH: 91,
 		width: 200,
-		kind: "IT für kleine Firmen",
-		text: "Mails, Telefon und Dateien für Firmen mit 1 bis 100 Leuten: Google Workspace, Telefonanlage und Betreuung. Eingerichtet und betreut aus Heilbronn.",
+		kind: "Mails, Telefon, Dateien",
+		text: "Google Workspace, Telefonanlage und Betreuung für Firmen mit 1 bis 100 Leuten. Wir richten alles ein und sind da, wenn etwas klemmt.",
 		href: "https://buchwald.digital/",
 		cta: "buchwald.digital",
 	},
@@ -158,11 +160,10 @@ const companies = [
 export const Firmen = () => (
 	<Section id="firmen">
 		<Inner>
-			<H2>Zwei Firmen, ein Anspruch.</H2>
+			<H2>Meine Firmen</H2>
 			<Lead>
-				Beide sitzen in Heilbronn, beide führe ich selbst. Die eine macht Websites
-				zum besten Mitarbeiter im Team. Die andere kümmert sich um alles, was im
-				Büro einfach laufen muss.
+				buchwald.digital ist eine Marke von dbw media. Dahinter steht dasselbe
+				Team in Heilbronn.
 			</Lead>
 			<CompanyGrid>
 				{companies.map((c) => (
@@ -253,10 +254,10 @@ export const Projekte = () => (
 	<Section id="projekte">
 		<Inner>
 			<span id="apps" />
-			<H2>Eigene Produkte statt nur Projekte.</H2>
+			<H2>Eigene Produkte</H2>
 			<Lead>
-				Aus echten Kundenproblemen entstanden und zu eigenen Produkten gereift:
-				Plugins und Tools, die wir selbst jeden Tag einsetzen.
+				Manche Probleme tauchen bei jedem zweiten Kunden auf. Dann bauen wir die
+				Lösung einmal richtig und machen ein Produkt daraus.
 			</Lead>
 			<AppGrid>
 				{apps.map((app) => {
@@ -279,8 +280,8 @@ export const Projekte = () => (
 			</AppGrid>
 			<WorkRow>
 				<p>
-					Dazu kommen die Kundenwebsites von dbw media, vom Handwerksbetrieb
-					bis zum Immobilienmakler.
+					Die Websites, die wir für Kunden gebaut haben, zeigt dbw media auf der
+					eigenen Seite.
 				</p>
 				<TextLink href="https://dbw-media.de/arbeiten/" target="_blank" rel="noopener noreferrer">
 					Arbeiten von dbw media ↗
@@ -407,10 +408,11 @@ export const BuehnePresse = () => {
 	return (
 		<Section id="presse">
 			<Inner>
-				<H2>Auf der Bühne und in der Zeitung.</H2>
+				<H2>Vorträge und Presse</H2>
 				<Lead>
-					Ich rede gern darüber, was ich im Agenturalltag lerne: auf Konferenzen,
-					in Interviews und manchmal auch, wenn mich etwas ärgert.
+					Im April 2026 habe ich beim WordCamp in Wien über Preise im Webdesign
+					gesprochen. Im August hat die Heilbronner Stimme zweimal über mich
+					berichtet.
 				</Lead>
 
 				<TalkCard id="speaking">
@@ -430,8 +432,8 @@ export const BuehnePresse = () => {
 							Dienstleister unvergleichlich.
 						</TalkTitle>
 						<TalkText>
-							Mein Weg vom klassischen Web-Dienstleister zum Lösungsanbieter, den
-							niemand mehr über den Preis vergleicht.
+							Warum Kunden zuerst nach dem Preis fragen und wie man als Agentur
+							aus diesem Vergleich herauskommt.
 						</TalkText>
 						<CardLinks>
 							<TextLink href={TALK_URL} target="_blank" rel="noopener noreferrer">
@@ -672,10 +674,10 @@ export const Aktuell = () => (
 	<Section id="aktuell">
 		<Inner>
 			<span id="youtube" />
-			<H2>Was mich gerade beschäftigt.</H2>
+			<H2>Instagram und YouTube</H2>
 			<Lead>
-				Auf Instagram zeige ich den Alltag als Unternehmer. Auf YouTube gibt es
-				WordPress-Wissen und das eine oder andere Selbstexperiment.
+				Auf Instagram nehme ich dich mit in meinen Alltag als Unternehmer. Auf
+				YouTube gibt es Videos zu WordPress und ein paar Experimente.
 			</Lead>
 			<SocialRow>
 				{socials.map((s) => (

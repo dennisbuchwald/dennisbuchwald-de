@@ -6,9 +6,9 @@ const cols = [
 		title: "Seite",
 		links: [
 			{ label: "Über mich", href: "/#about" },
-			{ label: "Projekte", href: "/#projekte" },
+			{ label: "Produkte", href: "/#projekte" },
 			{ label: "Apps & Plugins", href: "/apps" },
-			{ label: "Bühne & Presse", href: "/#presse" },
+			{ label: "Vorträge & Presse", href: "/#presse" },
 		],
 	},
 	{

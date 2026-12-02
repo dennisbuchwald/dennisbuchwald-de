@@ -6,9 +6,9 @@ import LiquidGlass from "../ui/LiquidGlass";
 const links = [
 	{ text: "Über mich", href: "/#about" },
 	{ text: "Firmen", href: "/#firmen" },
-	{ text: "Projekte", href: "/#projekte" },
-	{ text: "Bühne & Presse", href: "/#presse" },
-	{ text: "Aktuell", href: "/#aktuell" },
+	{ text: "Produkte", href: "/#projekte" },
+	{ text: "Vorträge & Presse", href: "/#presse" },
+	{ text: "Social Media", href: "/#aktuell" },
 ];
 
 const GlassNav = () => {
