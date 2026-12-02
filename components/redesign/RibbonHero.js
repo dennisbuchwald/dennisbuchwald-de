@@ -49,31 +49,30 @@ const Hero = styled.section`
 	min-height: 80svh;
 	display: flex;
 	align-items: center;
-	overflow: hidden;
-	padding: 140px 24px 96px;
+	padding: 140px 24px 200px;
 	background: #fbfbfd;
 
 	@media (max-width: 768px) {
 		min-height: 0;
 		align-items: flex-start;
-		padding: 120px 20px 280px;
+		padding: 120px 20px 220px;
 	}
 `;
 
 const RibbonBox = styled.div`
 	position: absolute;
 	z-index: -1;
+	left: 0;
 	right: 0;
-	bottom: 0;
-	width: min(1100px, 72%);
-	height: 100%;
+	bottom: -140px;
+	height: clamp(300px, 50%, 560px);
 	pointer-events: none;
-	-webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
-	mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
+	-webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 22%, #000 82%, transparent 100%);
+	mask-image: linear-gradient(to bottom, transparent 0, #000 22%, #000 82%, transparent 100%);
 
 	@media (max-width: 768px) {
-		width: 100%;
-		height: 300px;
+		bottom: -60px;
+		height: 260px;
 	}
 `;
 
