@@ -1,20 +1,18 @@
+import { useRef } from "react";
 import styled, { keyframes } from "styled-components";
 import { FaInstagram } from "react-icons/fa";
 import LiquidGlass from "../ui/LiquidGlass";
-import Beam from "./Beam";
+import WavyBackground from "./WavyBackground";
 import { Chip, Nowrap, Primary, Secondary } from "./ChipHero";
 
 const CALENDAR = "https://calendar.app.google/ZeDaDauE5puu3inf6";
 const INSTAGRAM = "https://www.instagram.com/dennisbuchwald/";
 
 const RibbonHero = () => {
+	const actionsRef = useRef(null);
 	return (
 	<Hero>
-		<Stage aria-hidden="true">
-			<Anchor>
-				<Beam />
-			</Anchor>
-		</Stage>
+		<WavyBackground anchorRef={actionsRef} />
 		<Content>
 			<H1>
 				Ich bin <Nowrap><Chip id="dennis" order={0} />.</Nowrap> Ich führe{" "}
@@ -25,7 +23,7 @@ const RibbonHero = () => {
 				kleinen Firmen Mails, Telefon und Dateien ein. Dazu entwickle ich eigene
 				Plugins wie Flinkform und spreche auf Konferenzen.
 			</Lead>
-			<Actions>
+			<Actions ref={actionsRef}>
 				<Primary href={CALENDAR} target="_blank" rel="noopener noreferrer">
 					Lass uns reden
 				</Primary>
@@ -51,35 +49,15 @@ const Hero = styled.section`
 	position: relative;
 	isolation: isolate;
 	overflow: hidden;
-	padding: 180px 24px 150px;
+	padding: 180px 24px 170px;
+	text-align: center;
 	background: #fbfbfd;
 
 	@media (max-width: 768px) {
-		padding: 120px 20px 260px;
+		padding: 120px 20px 140px;
 	}
 `;
 
-// Eye-catcher: a crisp beam of brand stripes, edge to edge.
-const Stage = styled.div`
-	position: absolute;
-	z-index: -1;
-	inset: 0;
-	pointer-events: none;
-	-webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
-	mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
-`;
-
-// Puts the beam's origin on the top-left corner of the copy.
-const Anchor = styled.div`
-	position: absolute;
-	top: 180px;
-	left: max(24px, calc(50% - 560px));
-
-	@media (max-width: 768px) {
-		top: 120px;
-		left: 20px;
-	}
-`;
 
 const Content = styled.div`
 	position: relative;
@@ -90,7 +68,8 @@ const Content = styled.div`
 
 const H1 = styled.h1`
 	margin: 0;
-	max-width: 820px;
+	max-width: 860px;
+	margin-inline: auto;
 	font-weight: 560;
 	font-size: clamp(30px, 3.7vw, 54px);
 	line-height: 1.3;
@@ -100,7 +79,7 @@ const H1 = styled.h1`
 `;
 
 const Lead = styled.p`
-	margin: 28px 0 0;
+	margin: 28px auto 0;
 	max-width: 560px;
 	font-size: clamp(17px, 1.5vw, 19px);
 	line-height: 1.6;
@@ -115,6 +94,7 @@ const Actions = styled.div`
 	margin-top: 36px;
 	display: flex;
 	align-items: center;
+	justify-content: center;
 	gap: 8px;
 	flex-wrap: wrap;
 	animation: ${fade} 0.7s cubic-bezier(0.215, 0.61, 0.355, 1) 0.55s both;
