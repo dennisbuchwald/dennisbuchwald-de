@@ -1,6 +1,7 @@
 import styled, { keyframes } from "styled-components";
 import { FaInstagram } from "react-icons/fa";
 import LiquidGlass from "../ui/LiquidGlass";
+import Beam from "./Beam";
 import { Chip, Nowrap, Primary, Secondary } from "./ChipHero";
 
 const CALENDAR = "https://calendar.app.google/ZeDaDauE5puu3inf6";
@@ -9,6 +10,11 @@ const INSTAGRAM = "https://www.instagram.com/dennisbuchwald/";
 const RibbonHero = () => {
 	return (
 	<Hero>
+		<Stage aria-hidden="true">
+			<Anchor>
+				<Beam />
+			</Anchor>
+		</Stage>
 		<Content>
 			<H1>
 				Ich bin <Nowrap><Chip id="dennis" order={0} />.</Nowrap> Ich führe{" "}
@@ -42,16 +48,36 @@ const fade = keyframes`
 `;
 
 const Hero = styled.section`
-	min-height: min(80svh, 760px);
-	display: flex;
-	align-items: center;
-	padding: 140px 24px 96px;
+	position: relative;
+	isolation: isolate;
+	overflow: hidden;
+	padding: 180px 24px 150px;
 	background: #fbfbfd;
 
 	@media (max-width: 768px) {
-		min-height: 0;
-		align-items: flex-start;
-		padding: 120px 20px 72px;
+		padding: 120px 20px 260px;
+	}
+`;
+
+// Eye-catcher: a crisp beam of brand stripes, edge to edge.
+const Stage = styled.div`
+	position: absolute;
+	z-index: -1;
+	inset: 0;
+	pointer-events: none;
+	-webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+	mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+`;
+
+// Puts the beam's origin on the top-left corner of the copy.
+const Anchor = styled.div`
+	position: absolute;
+	top: 180px;
+	left: max(24px, calc(50% - 560px));
+
+	@media (max-width: 768px) {
+		top: 120px;
+		left: 20px;
 	}
 `;
 
