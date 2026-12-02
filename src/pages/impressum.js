@@ -1,6 +1,6 @@
-import styled from "styled-components";
 import Head from "next/head";
 import Header2 from "../../components/Header2";
+import { LegalMain as Main } from "../../components/redesign/ui";
 import Footer from "../../components/Footer";
 
 const Impressum = () => {
@@ -81,18 +81,3 @@ const Impressum = () => {
 };
 
 export default Impressum;
-
-const Main = styled.main`
-	border-radius: 4rem;
-	margin-top: 100px;
-	margin: 1rem;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: left;
-	min-height: calc(100vh - 6rem);
-	background-color: ${(props) => props.theme.secondaryColor};
-	color: ${(props) => props.theme.textColor};
-	padding: 2rem;
-		@media screen and (max-width: 768px) {
-`;

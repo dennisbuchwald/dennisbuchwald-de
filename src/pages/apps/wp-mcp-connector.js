@@ -244,7 +244,6 @@ const WpMcpConnector = () => {
 						</Breadcrumb>
 						<HeroIconRow>
 							<HeroIcon src="/apps/icons/wpmcp-app.svg" alt="WP MCP Connector Plus" />
-							<Eyebrow>Open Source auf GitHub</Eyebrow>
 						</HeroIconRow>
 						<Title>
 							Die KI, die deine Website versteht, statt nur reinzuschreiben.
@@ -261,7 +260,6 @@ const WpMcpConnector = () => {
 							</PrimaryButton>
 						</HeroActions>
 					</Hero>
-					<GradientDivider />
 				</HeroWrapper>
 
 				{/* ── PROBLEM ── */}
@@ -446,11 +444,6 @@ const PageContent = styled.main` flex-grow: 1; `;
 
 const HeroWrapper = styled.div` background: #fbfbfd; width: 100%; `;
 
-const GradientDivider = styled.div`
-	width: 100%;
-	height: 8px;
-	background: linear-gradient(90deg, #ea2b1f, #ff3c6f, #ff4fdd, #7e56ff, #00b2ff);
-`;
 
 const Hero = styled.section`
 	max-width: calc(1200px + 8rem);
@@ -473,11 +466,6 @@ const BreadcrumbLink = styled(Link)` color: #888; text-decoration: none; &:hover
 const HeroIconRow = styled.div` display: flex; align-items: center; gap: 1rem; `;
 const HeroIcon = styled.img` width: 7rem; height: 7rem; `;
 
-const Eyebrow = styled.span`
-	display: inline-block; padding: 0.28rem 0.85rem; font-size: 0.75rem; font-weight: 700;
-	text-transform: uppercase; letter-spacing: 0.12em; color: #fff; border-radius: 999px;
-	background: linear-gradient(135deg, #ea2b1f, #ff3c6f, #ff4fdd, #7e56ff, #00b2ff);
-`;
 
 const Title = styled.h1`
 	font-size: 2.75rem; font-weight: 800; color: #111; line-height: 1.15; max-width: 760px; margin: 0;

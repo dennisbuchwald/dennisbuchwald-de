@@ -398,7 +398,6 @@ const ImmoSuite = () => {
 						</Breadcrumb>
 						<HeroIconRow>
 							<HeroIcon src="/apps/icons/immosuite-app.svg" alt="Immo Suite" />
-							<Eyebrow>WordPress Immobilien-Plugin</Eyebrow>
 						</HeroIconRow>
 						<Title>
 							Wie ImmoScout und Kleinanzeigen, nur auf deiner eigenen Website.
@@ -433,7 +432,6 @@ const ImmoSuite = () => {
 							</HeroBylineLink>
 						</HeroByline>
 					</Hero>
-					<GradientDivider />
 				</HeroWrapper>
 
 				{/* ── PROBLEM ── */}
@@ -887,11 +885,6 @@ const HeroWrapper = styled.div`
 	width: 100%;
 `;
 
-const GradientDivider = styled.div`
-	width: 100%;
-	height: 8px;
-	background: linear-gradient(90deg, #ea2b1f, #ff3c6f, #ff4fdd, #7e56ff, #00b2ff);
-`;
 
 const Hero = styled.section`
 	max-width: calc(1200px + 8rem);
@@ -936,17 +929,6 @@ const HeroIcon = styled.img`
 	height: 7rem;
 `;
 
-const Eyebrow = styled.span`
-	display: inline-block;
-	padding: 0.28rem 0.85rem;
-	font-size: 0.75rem;
-	font-weight: 700;
-	text-transform: uppercase;
-	letter-spacing: 0.12em;
-	color: #fff;
-	border-radius: 999px;
-	background: linear-gradient(135deg, #ea2b1f, #ff3c6f, #ff4fdd, #7e56ff, #00b2ff);
-`;
 
 const Title = styled.h1`
 	font-size: 2.75rem;
@@ -1235,7 +1217,7 @@ const DemoButton = styled.a`
 	font-size: 0.95rem;
 	font-weight: 700;
 	color: #fff;
-	background: linear-gradient(135deg, #ea2b1f, #ff3c6f, #ff4fdd, #7e56ff, #00b2ff);
+	background: #111114;
 	border-radius: 999px;
 	text-decoration: none;
 	transition: opacity 0.2s ease, transform 0.2s ease;
@@ -1812,7 +1794,7 @@ const SubmitButton = styled.button`
 	font-size: 1rem;
 	font-weight: 700;
 	color: #fff;
-	background: linear-gradient(135deg, #ea2b1f, #ff3c6f, #ff4fdd, #7e56ff, #00b2ff);
+	background: #111114;
 	border: none;
 	border-radius: 999px;
 	cursor: pointer;

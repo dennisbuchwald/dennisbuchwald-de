@@ -74,7 +74,6 @@ const Apps = () => {
 			<PageContent>
 				<HeroWrapper>
 					<Hero>
-						<Eyebrow>Eigenentwicklungen</Eyebrow>
 						<Title>Apps & Plugins.</Title>
 						<Intro>
 							Jede dieser Apps ist aus einem echten Kundenproblem entstanden.
@@ -87,7 +86,6 @@ const Apps = () => {
 							kommerziellen Komplettlösung.
 						</Intro>
 					</Hero>
-					<GradientDivider />
 				</HeroWrapper>
 				<Section>
 					<AppsGrid />
@@ -110,11 +108,6 @@ const HeroWrapper = styled.div`
 	width: 100%;
 `;
 
-const GradientDivider = styled.div`
-	width: 100%;
-	height: 8px;
-	background: linear-gradient(90deg, #ea2b1f, #ff3c6f, #ff4fdd, #7e56ff, #00b2ff);
-`;
 
 const Hero = styled.section`
 	max-width: calc(1200px + 8rem);
@@ -132,25 +125,6 @@ const Hero = styled.section`
 	}
 `;
 
-const Eyebrow = styled.span`
-	display: inline-block;
-	align-self: flex-start;
-	padding: 0.28rem 0.85rem;
-	font-size: 0.75rem;
-	font-weight: 700;
-	text-transform: uppercase;
-	letter-spacing: 0.12em;
-	color: #fff;
-	border-radius: 999px;
-	background: linear-gradient(
-		135deg,
-		#ea2b1f,
-		#ff3c6f,
-		#ff4fdd,
-		#7e56ff,
-		#00b2ff
-	);
-`;
 
 const Title = styled.h1`
 	font-size: 3rem;

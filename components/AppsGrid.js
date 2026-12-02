@@ -22,20 +22,12 @@ const AppsGrid = () => {
 								<FaWordpress />
 							)}
 						</IconTile>
-						<Badges>
-							{app.badges.map((badge) => (
-								<Badge key={badge}>{badge}</Badge>
-							))}
-						</Badges>
+						<Badges>{app.badges.join(" · ")}</Badges>
 					</CardTop>
 					<CardTitle>{app.name}</CardTitle>
 					<Tagline>{app.tagline}</Tagline>
 					<Description>{app.description}</Description>
-					<Tags>
-						{app.tags.map((tag) => (
-							<Tag key={tag}>{tag}</Tag>
-						))}
-					</Tags>
+					<Tags>{app.tags.join(" · ")}</Tags>
 					<Links>
 						<LinksLeft>
 							{app.links.map((link) => (
@@ -120,23 +112,11 @@ const AppIcon = styled.img`
 	height: 100%;
 `;
 
-const Badges = styled.div`
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: flex-end;
-	gap: 0.4rem;
-`;
-
-const Badge = styled.span`
-	font-size: 0.7rem;
-	font-weight: 600;
-	text-transform: uppercase;
-	letter-spacing: 0.06em;
-	padding: 0.22rem 0.6rem;
-	border-radius: 999px;
-	color: ${(props) => props.theme.textSecondary};
-	background: ${(props) => props.theme.bgCard};
-	border: 1px solid ${(props) => props.theme.borderCard};
+const Badges = styled.p`
+	margin: 0;
+	text-align: right;
+	font-size: 0.8rem;
+	color: ${(props) => props.theme.textMuted};
 `;
 
 const CardTitle = styled.h3`
@@ -161,27 +141,10 @@ const Description = styled.p`
 	flex: 1;
 `;
 
-const Tags = styled.div`
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.4rem;
-`;
-
-const Tag = styled.span`
-	font-size: 0.72rem;
-	font-weight: 600;
-	letter-spacing: 0.04em;
-	padding: 0.22rem 0.65rem;
-	border-radius: 999px;
-	color: #fff;
-	background: linear-gradient(
-				${(props) => props.theme.bg},
-				${(props) => props.theme.bg}
-			)
-			padding-box,
-		linear-gradient(135deg, #ea2b1f, #ff3c6f, #ff4fdd, #7e56ff, #00b2ff)
-			border-box;
-	border: 1px solid transparent;
+const Tags = styled.p`
+	margin: 0;
+	font-size: 0.8rem;
+	color: ${(props) => props.theme.textMuted};
 `;
 
 const DetailLink = styled(Link)`
