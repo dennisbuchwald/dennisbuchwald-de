@@ -1,3 +1,4 @@
+import { useRouter } from "next/router";
 import styled, { keyframes } from "styled-components";
 import { FaInstagram } from "react-icons/fa";
 import LiquidGlass from "../ui/LiquidGlass";
@@ -7,11 +8,19 @@ import { Chip, Nowrap, Primary, Secondary } from "./ChipHero";
 const CALENDAR = "https://calendar.app.google/ZeDaDauE5puu3inf6";
 const INSTAGRAM = "https://www.instagram.com/dennisbuchwald/";
 
-const RibbonHero = () => (
+const VARIANTS = { a: "silk", b: "stripes", c: "veil", d: "lines", e: "whisper", f: "none" };
+
+const RibbonHero = () => {
+	// Temporary: ?hero=a|b|c|d to compare ribbon styles.
+	const { query } = useRouter();
+	const variant = VARIANTS[query.hero] || "whisper";
+	return (
 	<Hero>
-		<RibbonBox>
-			<Ribbon />
-		</RibbonBox>
+		{variant !== "none" && (
+			<RibbonBox>
+				<Ribbon key={variant} variant={variant} />
+			</RibbonBox>
+		)}
 		<Content>
 			<H1>
 				Ich bin <Nowrap><Chip id="dennis" order={0} />.</Nowrap> Ich führe{" "}
@@ -34,7 +43,8 @@ const RibbonHero = () => (
 			</Actions>
 		</Content>
 	</Hero>
-);
+	);
+};
 
 export default RibbonHero;
 
@@ -49,7 +59,7 @@ const Hero = styled.section`
 	min-height: 80svh;
 	display: flex;
 	align-items: center;
-	padding: 140px 24px 200px;
+	padding: 140px 24px 160px;
 	background: #fbfbfd;
 
 	@media (max-width: 768px) {
