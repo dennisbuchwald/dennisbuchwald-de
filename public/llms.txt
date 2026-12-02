@@ -1,0 +1,36 @@
+# Dennis Buchwald
+
+> Dennis Buchwald ist Unternehmer aus Heilbronn. Er gründete die Digitalagentur dbw media und buchwald.digital, entwickelt eigene WordPress-Plugins und Web-Tools wie Flinkform und e-mail-check.de und spricht auf Konferenzen wie dem WordCamp Wien 2026.
+
+Seine erste Website hat er mit elf Jahren gebaut. Sein Anspruch an Websites: Eine Website ist der beste Mitarbeiter im Team und soll Anfragen, Bewerbungen oder Verkäufe bringen, nicht nur gut aussehen.
+
+## Firmen
+
+- [dbw media](https://dbw-media.de): Digitalagentur in Heilbronn für Websites, Landingpages, Onlineshops, SEO, Google-, Meta- und Spotify-Ads sowie Website-Betreuung. Gründer und Inhaber: Dennis Buchwald.
+- [buchwald.digital](https://buchwald.digital/): Google Workspace, Telefonanlage und IT-Betreuung für Firmen mit 1 bis 100 Mitarbeitern, eine Marke von dbw media.
+- [Kundenprojekte von dbw media](https://dbw-media.de/arbeiten/)
+
+## Eigene Produkte
+
+- [e-mail-check.de](https://www.dennisbuchwald.de/apps/e-mail-check): Kostenloser deutscher Mail-Tester für SPF, DKIM, DMARC und Sperrlisten.
+- [Flinkform](https://flinkform.de/): Block-basiertes Formular-Plugin für WordPress, kostenlos auf WordPress.org, mit Pro-Version.
+- [Immo Suite](https://www.dennisbuchwald.de/apps/immo-suite): WordPress-Plugin für Immobilienmakler, zeigt Objekte aus der Maklersoftware automatisch auf der eigenen Website.
+- [Logo Slider](https://www.dennisbuchwald.de/apps/logo-slider): WordPress-Plugin für endlos laufende Logo- und Text-Carousels.
+- [WP MCP Connector Plus](https://www.dennisbuchwald.de/apps/wp-mcp-connector): Open-Source-Plugin, über das KI-Agenten WordPress-Seiten als Gutenberg-Blockbaum bearbeiten.
+- [Alle Apps & Plugins](https://www.dennisbuchwald.de/apps)
+
+## Bühne und Presse
+
+- WordCamp Wien 2026, 11. April 2026: Talk „Schluss mit ‚Was kostet eine Website?‘ So machst du dich als Dienstleister unvergleichlich“. [Aufzeichnung auf WordPress.tv](https://wordpress.tv/2026/04/27/schluss-mit-was-kostet-eine-website-so-machst-du-dich-als-dienstleister-unvergleichlich/)
+- Heilbronner Stimme, 12. August 2026: [Gründer kritisiert Brief von Stadt Heilbronn](https://www.stimme.de/heilbronn/stadt-heilbronn/buerokratie-wahnsinn-gruender-jungunternehmer-bussgeld-drohung-1000-euro-muellgebuehr-auswandern-aerger-rathaus-brief-art-5203624)
+- Heilbronner Stimme, 13. August 2026: [Heilbronn reagiert auf Kritik eines Gründers](https://www.stimme.de/heilbronn/stadt-heilbronn/unternehmer-gruender-brief-rathaus-kritik-tiktok-buerokratie-bussgeld-drohung-muell-reaktion-aenderung-geplant-begruessung-art-5203986)
+- [Pressefoto](https://www.dennisbuchwald.de/presse/dennis-buchwald-pressefoto.jpg)
+
+## Kontakt und Profile
+
+- E-Mail: hallo@dennisbuchwald.de
+- [Termin vereinbaren](https://calendar.app.google/ZeDaDauE5puu3inf6)
+- [Instagram @dennisbuchwald](https://www.instagram.com/dennisbuchwald/)
+- [YouTube @dennisbuchwald](https://www.youtube.com/@dennisbuchwald)
+- [LinkedIn](https://www.linkedin.com/in/dennisbuchwald/)
+- [GitHub](https://github.com/dennisbuchwald)
