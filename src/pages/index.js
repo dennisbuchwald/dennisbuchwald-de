@@ -1,45 +1,45 @@
 import styled from "styled-components";
 import Head from "next/head";
-import Header from "../../components/Header";
-import Footer from "../../components/Footer";
-import Start from "../../components/Start";
-import UeberMich from "../../components/UeberMich";
-import Projekte from "../../components/Projekte";
-import Youtube from "../../components/Youtube";
-import Speaking from "../../components/Speaking";
-import Presse from "../../components/Presse";
-import AppsTeaser from "../../components/AppsTeaser";
-import DBWMedia from "../../components/DBWMedia";
+import GlassNav from "../../components/redesign/GlassNav";
+import ChipHero from "../../components/redesign/ChipHero";
+import {
+	About,
+	Firmen,
+	Projekte,
+	BuehnePresse,
+	Aktuell,
+} from "../../components/redesign/HomeSections";
 import FinalCTA from "../../components/FinalCTA";
+import Footer from "../../components/Footer";
 
 const Home = () => {
 	return (
 		<div id="top">
 			<Head>
 				<title>
-					Dennis Buchwald - Webentwickler, Speaker & Gründer dbw media
+					Dennis Buchwald - Unternehmer, Gründer von dbw media & buchwald.digital
 				</title>
 				<meta
 					name="description"
-					content="Dennis Buchwald - WordPress-Entwickler, Plugin-Autor, Speaker und Gründer von dbw media. Ich helfe Unternehmen, online sichtbar zu werden. Digitalagentur für Webdesign, SEO und Online-Marketing in Heilbronn."
+					content="Dennis Buchwald ist Unternehmer aus Heilbronn: Gründer der Digitalagentur dbw media und von buchwald.digital, Entwickler von Flinkform und Speaker beim WordCamp Wien 2026. Projekte, Presse und Kontakt."
 				/>
 				<link rel="canonical" href="https://www.dennisbuchwald.de" />
 				<meta
 					property="og:title"
-					content="Dennis Buchwald - Webentwickler, Speaker & Gründer dbw media"
+					content="Dennis Buchwald - Unternehmer, Gründer von dbw media & buchwald.digital"
 				/>
 				<meta
 					property="og:description"
-					content="Webentwickler, Speaker und Gründer von dbw media. Ich helfe Unternehmen, online sichtbar zu werden: mit Webdesign, SEO und Online-Marketing aus Heilbronn."
+					content="Unternehmer aus Heilbronn. Gründer von dbw media und buchwald.digital, Entwickler von Flinkform, Speaker beim WordCamp Wien 2026."
 				/>
 				<meta property="og:url" content="https://www.dennisbuchwald.de" />
 				<meta
 					name="twitter:title"
-					content="Dennis Buchwald - Webentwickler, Speaker & Gründer dbw media"
+					content="Dennis Buchwald - Unternehmer, Gründer von dbw media & buchwald.digital"
 				/>
 				<meta
 					name="twitter:description"
-					content="Webentwickler, Speaker und Gründer von dbw media. Ich helfe Unternehmen, online sichtbar zu werden: mit Webdesign, SEO und Online-Marketing aus Heilbronn."
+					content="Unternehmer aus Heilbronn. Gründer von dbw media und buchwald.digital, Entwickler von Flinkform, Speaker beim WordCamp Wien 2026."
 				/>
 				<script
 					type="application/ld+json"
@@ -48,18 +48,39 @@ const Home = () => {
 							{
 								"@context": "https://schema.org",
 								"@type": "Person",
+								"@id": "https://www.dennisbuchwald.de/#person",
 								name: "Dennis Buchwald",
+								givenName: "Dennis",
+								familyName: "Buchwald",
 								url: "https://www.dennisbuchwald.de",
+								image: "https://www.dennisbuchwald.de/presse/dennis-buchwald-pressefoto.jpg",
+								description:
+									"Dennis Buchwald ist Unternehmer aus Heilbronn. Er gründete die Digitalagentur dbw media und buchwald.digital, entwickelt eigene WordPress-Plugins wie Flinkform und spricht auf Konferenzen wie dem WordCamp Wien 2026.",
 								jobTitle: [
-									"Webentwickler",
-									"Plugin-Entwickler",
+									"Unternehmer",
 									"Gründer",
+									"Webentwickler",
 									"Speaker",
+								],
+								knowsAbout: [
+									"WordPress",
+									"Webdesign",
+									"Suchmaschinenoptimierung",
+									"Online-Marketing",
+									"Google Workspace",
+									"Plugin-Entwicklung",
 								],
 								worksFor: {
 									"@type": "Organization",
+									"@id": "https://dbw-media.de/#organization",
 									name: "dbw media",
 									url: "https://dbw-media.de",
+									founder: { "@id": "https://www.dennisbuchwald.de/#person" },
+									address: {
+										"@type": "PostalAddress",
+										addressLocality: "Heilbronn",
+										addressCountry: "DE",
+									},
 									brand: {
 										"@type": "Brand",
 										name: "buchwald.digital",
@@ -73,6 +94,7 @@ const Home = () => {
 								},
 								sameAs: [
 									"https://dbw-media.de",
+									"https://buchwald.digital/",
 									"https://github.com/dennisbuchwald",
 									"https://www.linkedin.com/in/dennisbuchwald/",
 									"https://www.youtube.com/@dennisbuchwald",
@@ -152,31 +174,16 @@ const Home = () => {
 					}}
 				/>
 			</Head>
-			<Header />
-			<PageContent>
-				<HeroWrapper>
-					<HeroSection>
-						<Start />
-					</HeroSection>
-					<GradientDivider />
-				</HeroWrapper>
-				<Section>
-					<UeberMich />
-				</Section>
-				<Section>
-					<AppsTeaser />
-				</Section>
-				<Speaking />
-				<Presse />
-				<SliderSection>
-					<Youtube />
-				</SliderSection>
-				<SliderSection>
-					<Projekte />
-				</SliderSection>
+			<GlassNav />
+			<Main>
+				<ChipHero />
+				<About />
+				<Firmen />
+				<Projekte />
+				<BuehnePresse />
+				<Aktuell />
 				<FinalCTA />
-				<DBWMedia />
-			</PageContent>
+			</Main>
 			<Footer />
 		</div>
 	);
@@ -184,61 +191,6 @@ const Home = () => {
 
 export default Home;
 
-const PageContent = styled.main`
+const Main = styled.main`
 	flex-grow: 1;
-`;
-
-const HeroWrapper = styled.div`
-	background: #fbfbfd;
-	width: 100%;
-`;
-
-const GradientDivider = styled.div`
-	width: 100%;
-	height: 8px;
-	background: linear-gradient(90deg, #ea2b1f, #ff3c6f, #ff4fdd, #7e56ff, #00b2ff);
-`;
-
-const HeroSection = styled.section`
-	max-width: calc(1200px + 8rem);
-	width: 100%;
-	margin: 0 auto;
-	padding: 2rem 4rem;
-	padding-top: 120px;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-	min-height: calc(100vh - 8px);
-
-	@media screen and (max-width: 768px) {
-		padding: 2rem 1.5rem;
-		padding-top: 100px;
-	}
-`;
-
-const Section = styled.section`
-	/* max-width includes horizontal padding so inner content = 1200px on wide screens */
-	max-width: calc(1200px + 8rem);
-	width: 100%;
-	margin: 0 auto;
-	padding: 6rem 4rem;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: center;
-
-	@media screen and (max-width: 768px) {
-		padding: 4rem 1.5rem;
-	}
-`;
-
-/* Full-width wrapper for slider sections - no horizontal padding so cards bleed to viewport edge */
-const SliderSection = styled.section`
-	width: 100%;
-	padding: 6rem 0;
-
-	@media screen and (max-width: 768px) {
-		padding: 4rem 0;
-	}
 `;
