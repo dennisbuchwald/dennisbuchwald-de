@@ -1,18 +1,16 @@
-import { useRef } from "react";
 import styled, { keyframes } from "styled-components";
 import { FaInstagram } from "react-icons/fa";
 import LiquidGlass from "../ui/LiquidGlass";
-import WavyBackground from "./WavyBackground";
+import BeamsCollision from "./BeamsCollision";
 import { Chip, Nowrap, Primary, Secondary } from "./ChipHero";
 
 const CALENDAR = "https://calendar.app.google/ZeDaDauE5puu3inf6";
 const INSTAGRAM = "https://www.instagram.com/dennisbuchwald/";
 
 const RibbonHero = () => {
-	const actionsRef = useRef(null);
 	return (
 	<Hero>
-		<WavyBackground anchorRef={actionsRef} />
+		<BeamsCollision />
 		<Content>
 			<H1>
 				Ich bin <Nowrap><Chip id="dennis" order={0} />.</Nowrap> Ich führe{" "}
@@ -23,7 +21,7 @@ const RibbonHero = () => {
 				kleinen Firmen Mails, Telefon und Dateien ein. Dazu entwickle ich eigene
 				Plugins wie Flinkform und spreche auf Konferenzen.
 			</Lead>
-			<Actions ref={actionsRef}>
+			<Actions>
 				<Primary href={CALENDAR} target="_blank" rel="noopener noreferrer">
 					Lass uns reden
 				</Primary>
