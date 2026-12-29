@@ -8,6 +8,11 @@
 	"metaTitle": "WordPress schneller machen: 5 Tipps aus der Praxis",
 	"metaDescription": "Hosting, Caching, Bilder, Plugins und Datenbank: Mit diesen 5 Tipps lädt deine WordPress-Website schneller. Mit Video und konkreten Plugins.",
 	"teaser": "Hosting, Cache, Bilder, Plugins und Datenbank: hier holst du am meisten Ladezeit raus.",
+	"tldr": [
+		"Fang beim Hosting an. Ist der Server zu schwach, hilft der Rest wenig.",
+		"Dann Caching einschalten und Bilder verkleinern, am besten als WebP.",
+		"Zum Schluss unnötige Plugins löschen und die Datenbank aufräumen."
+	],
 	"intro": [
 		"Viele WordPress-Websites laden ewig, und Besucher sind dann schnell wieder weg. Diese fünf Punkte gehe ich bei jeder langsamen Website durch, in genau dieser Reihenfolge."
 	],

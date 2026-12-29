@@ -153,6 +153,14 @@ const VideoPage = ({ video, more }) => {
 
 					<Columns>
 						<Article>
+							<Tldr aria-labelledby="tldr">
+								<h2 id="tldr">TL;DR</h2>
+								<ul>
+									{video.tldr.map((item) => (
+										<li key={item}>{item}</li>
+									))}
+								</ul>
+							</Tldr>
 							{video.intro.map((p) => (
 								<Intro key={p}>
 									<RichText>{p}</RichText>
@@ -291,6 +299,22 @@ const Article = styled.article`
 	}
 	> a {
 		margin-top: 48px;
+	}
+`;
+
+const Tldr = styled.section`
+	margin-bottom: 40px;
+	padding: 26px 30px 28px;
+	border-radius: 24px;
+	background: #f4f3f8;
+
+	&& h2 {
+		margin: 0 0 12px;
+		font-size: 20px;
+	}
+
+	@media (max-width: 600px) {
+		padding: 22px 20px 24px;
 	}
 `;
 

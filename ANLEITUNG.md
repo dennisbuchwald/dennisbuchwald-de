@@ -178,7 +178,7 @@ dennisbuchwald-de/
 
 Startseite, `/videos`, Unterseite und Google-Daten entstehen automatisch aus zwei Dateien:
 
-1. `content/videos/<slug>.json`: am besten eine vorhandene Datei kopieren. Felder: `youtubeId`, `title`, `published` (JJJJ-MM-TT), `duration` (Sekunden), `topic`, `metaTitle` (bis ca. 60 Zeichen), `metaDescription` (bis ca. 155), `teaser`, `intro`, `chapters` (`[Sekunde, "Name"]`, erstes bei 0), `sections` (`heading`, `text`, optional `list`). Links im Text: `[Wort](https://...)`.
+1. `content/videos/<slug>.json`: am besten eine vorhandene Datei kopieren. Felder: `youtubeId`, `title`, `published` (JJJJ-MM-TT), `duration` (Sekunden), `topic`, `metaTitle` (bis ca. 60 Zeichen), `metaDescription` (bis ca. 155), `teaser`, `tldr` (drei kurze Sätze), `intro`, `chapters` (`[Sekunde, "Name"]`, erstes bei 0), `sections` (`heading`, `text`, optional `list`). Links im Text: `[Wort](https://...)`.
 2. `public/videos/<slug>.jpg`: Thumbnail, 1280x720.
 
 Danach `npm run build`, `npm run sitemap`, prüfen, committen und auf `main` pushen. Erst pushen, wenn das Video öffentlich ist.

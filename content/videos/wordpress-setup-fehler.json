@@ -8,6 +8,11 @@
 	"metaTitle": "WordPress einrichten: 7 Anfängerfehler, die du vermeiden kannst",
 	"metaDescription": "Vom One-Click-Paket bis zur vergessenen Backup-Routine: 7 typische Fehler beim WordPress-Setup und wie du sie gleich am Anfang vermeidest.",
 	"teaser": "Sieben Anfängerfehler vom One-Click-Paket bis zum fehlenden Backup, und wie du es gleich richtig machst.",
+	"tldr": [
+		"Gleich nach der Installation: unnötige Plugins löschen und Permalinks auf „Beitragsname“ stellen.",
+		"Nimm nicht „admin“ als Benutzernamen und richte Backups ein, die du auch testest.",
+		"Spar nicht am Hosting und prüfe, ob Google deine Website überhaupt aufnehmen darf."
+	],
 	"intro": [
 		"Du setzt gerade eine Website mit WordPress auf? Dann schau dir vorher diese sieben Fehler an. Ich sehe sie immer wieder, und die meisten sind in ein paar Minuten behoben."
 	],

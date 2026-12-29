@@ -8,6 +8,11 @@
 	"metaTitle": "Eine eigene Website im Darkweb: mein Selbstexperiment",
 	"metaDescription": "Kann man einfach so eine Website im Darkweb veröffentlichen? Ich habe es mit einem Raspberry Pi zu Hause ausprobiert. So lief das Experiment.",
 	"teaser": "Ein Raspberry Pi, ein bisschen HTML und die Frage: Kann man einfach so im Darkweb online gehen?",
+	"tldr": [
+		"Ja, das geht: mit einem Raspberry Pi zu Hause und dem Tor-Netzwerk.",
+		"Es war viel einfacher, als ich dachte.",
+		"Das Darkweb zu betreten ist nicht verboten, und es gibt dort nicht nur Illegales."
+	],
 	"intro": [
 		"Das Darkweb war für mich immer ein Mysterium. Als Webentwickler wollte ich wissen, wie eine Website dort überhaupt hinkommt. Also habe ich es ausprobiert, mit einem Raspberry Pi bei mir zu Hause."
 	],
