@@ -1,10 +1,10 @@
 import styled from "styled-components";
-import { FaInstagram } from "react-icons/fa";
+import { FaYoutube } from "react-icons/fa";
 import BeamsCollision from "./BeamsCollision";
 import { Chip, Nowrap, Primary } from "./Chips";
 
 const CALENDAR = "https://calendar.app.google/ZeDaDauE5puu3inf6";
-const INSTAGRAM = "https://www.instagram.com/dennisbuchwald/";
+const YOUTUBE = "https://www.youtube.com/@dennisbuchwald";
 
 const RibbonHero = () => {
 	return (
@@ -24,8 +24,8 @@ const RibbonHero = () => {
 				<Primary href={CALENDAR} target="_blank" rel="noopener noreferrer">
 					Lass uns reden
 				</Primary>
-				<Outline href={INSTAGRAM} target="_blank" rel="noopener noreferrer">
-					<FaInstagram aria-hidden="true" /> Folg mir auf Instagram
+				<Outline href={YOUTUBE} target="_blank" rel="noopener noreferrer">
+					<FaYoutube aria-hidden="true" /> Folg mir auf YouTube
 				</Outline>
 			</Actions>
 		</Content>
