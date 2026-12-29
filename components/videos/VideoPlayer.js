@@ -1,43 +1,36 @@
 import styled from "styled-components";
 import Image from "next/image";
-import Link from "next/link";
 import { FaPlay } from "react-icons/fa";
 import { thumb } from "./format";
 
 // Nothing is requested from YouTube until the visitor presses play.
 const VideoPlayer = ({ video, play, onPlay }) => (
-	<div>
-		<Frame>
-			{play ? (
-				<iframe
-					key={play.id}
-					src={`https://www.youtube-nocookie.com/embed/${video.youtubeId}?autoplay=1&rel=0&start=${play.start}`}
-					title={video.title}
-					allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-					referrerPolicy="strict-origin-when-cross-origin"
-					allowFullScreen
+	<Frame>
+		{play ? (
+			<iframe
+				key={play.id}
+				src={`https://www.youtube-nocookie.com/embed/${video.youtubeId}?autoplay=1&rel=0&start=${play.start}`}
+				title={video.title}
+				allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+				referrerPolicy="strict-origin-when-cross-origin"
+				allowFullScreen
+			/>
+		) : (
+			<Poster type="button" onClick={onPlay} aria-label={`Video abspielen: ${video.title}`}>
+				<Image
+					src={thumb(video.slug)}
+					alt=""
+					fill
+					priority
+					sizes="(max-width: 1120px) 100vw, 1120px"
+					style={{ objectFit: "cover" }}
 				/>
-			) : (
-				<Poster type="button" onClick={onPlay} aria-label={`Video abspielen: ${video.title}`}>
-					<Image
-						src={thumb(video.slug)}
-						alt=""
-						fill
-						priority
-						sizes="(max-width: 1120px) 100vw, 1120px"
-						style={{ objectFit: "cover" }}
-					/>
-					<Play aria-hidden="true">
-						<FaPlay />
-					</Play>
-				</Poster>
-			)}
-		</Frame>
-		<Note>
-			Das Video lädt erst beim Abspielen von YouTube. Dabei werden Daten an Google
-			übertragen, mehr dazu im <Link href="/datenschutzerklaerung">Datenschutz</Link>.
-		</Note>
-	</div>
+				<Play aria-hidden="true">
+					<FaPlay />
+				</Play>
+			</Poster>
+		)}
+	</Frame>
 );
 
 export default VideoPlayer;
@@ -101,16 +94,5 @@ const Play = styled.span`
 		width: 64px;
 		height: 64px;
 		font-size: 20px;
-	}
-`;
-
-const Note = styled.p`
-	margin: 14px 0 0;
-	font-size: 14px;
-	line-height: 1.5;
-	color: #6e6e78;
-
-	a {
-		color: inherit;
 	}
 `;
