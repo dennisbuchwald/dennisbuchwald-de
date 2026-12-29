@@ -19,7 +19,7 @@ const Datenschutzerklaerung = () => {
 			<Main>
 				<h1>Datenschutzerklärung</h1>
 				<p>
-					Letzte Änderung: 24. Juni 2023
+					Letzte Änderung: 29. Dezember 2026
 					<br />
 					Verantwortlicher für den Datenschutz: {Name}
 					<br />
@@ -37,8 +37,24 @@ const Datenschutzerklaerung = () => {
 				</p>
 				<h2>Externe Dienste und Datenverarbeitung</h2>
 				<p>
-					Wir verwenden keine externen Dienste, die personenbezogene Daten von
-					Nutzern sammeln und verwenden.
+					Außer den unten genannten YouTube-Videos verwenden wir keine externen
+					Dienste, die personenbezogene Daten von Nutzern sammeln und verwenden.
+				</p>
+				<h2>YouTube-Videos</h2>
+				<p>
+					Auf unseren Videoseiten kannst du Videos von YouTube abspielen. Anbieter
+					ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4,
+					Irland. Vor dem Klick auf „Abspielen“ besteht keine Verbindung zu YouTube,
+					das Vorschaubild liegt auf unserem Server. Erst mit dem Klick wird das
+					Video über youtube-nocookie.com geladen. Dabei erhält Google unter anderem
+					deine IP-Adresse und kann Daten auf deinem Gerät speichern, auch eine
+					Übertragung in die USA ist möglich. Rechtsgrundlage ist deine Einwilligung
+					durch den Klick (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Mehr dazu
+					in der{" "}
+					<a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener noreferrer">
+						Datenschutzerklärung von Google
+					</a>
+					.
 				</p>
 				<h2>Ihre Datenschutzrechte</h2>
 				<p>

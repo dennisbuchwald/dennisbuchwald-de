@@ -1,0 +1,86 @@
+{
+	"slug": "mein-zweites-erstes-video",
+	"youtubeId": "cbqGWbeG-qw",
+	"title": "Mein (zweites) erstes Video",
+	"published": "2026-12-27",
+	"duration": 625,
+	"topic": "Selbstständigkeit & ADHS",
+	"metaTitle": "52 YouTube-Videos in einem Jahr, mit ADHS und eigener Agentur",
+	"metaDescription": "Warum ich 2027 jeden Sonntag ein YouTube-Video hochlade, was mein erster Versuch mir gezeigt hat und was dich auf dem Kanal erwartet.",
+	"teaser": "Drei Jahre Social Media, viele Stunden Arbeit und wenig Spaß. Warum ich jetzt komplett auf YouTube setze.",
+	"intro": [
+		"Ich habe mir für 2027 vorgenommen, 52 Videos zu machen. Jeden Sonntag eins. Mit ADHS und eigener Agentur ist das eine meiner größten Herausforderungen, und genau deshalb kam das erste schon am letzten Sonntag 2026."
+	],
+	"chapters": [
+		[
+			0,
+			"Drei Jahre Social Media"
+		],
+		[
+			23,
+			"Wer bin ich?"
+		],
+		[
+			35,
+			"Mein erster Versuch auf YouTube"
+		],
+		[
+			122,
+			"10.000 Follower? Hat nicht geklappt"
+		],
+		[
+			244,
+			"Warum ich 2027 auf YouTube setze"
+		],
+		[
+			313,
+			"Was dich hier erwartet"
+		],
+		[
+			420,
+			"Was ich beruflich mache"
+		],
+		[
+			494,
+			"Vom Handwerksmeister zur eigenen Agentur"
+		],
+		[
+			570,
+			"Sei dabei!"
+		]
+	],
+	"sections": [
+		{
+			"heading": "Warum es mein zweites erstes Video ist",
+			"text": [
+				"Ich hatte schon einmal mit YouTube angefangen, noch vor meiner Selbstständigkeit. Damals habe ich vor allem Selbstexperimente gemacht, zum Beispiel [eine Website im Darkweb](/videos/website-im-darkweb) oder [eine Pokémon-Edition von AliExpress](/videos/pokemon-rote-edition-aliexpress).",
+				"Die Videos waren aber zu aufwendig, um das Niveau zu halten. Und weil das erste so gut lief, hatte ich beim nächsten nur noch die Zahlen im Kopf. Später kamen Videos dazu, die vor allem Werbung für die Firma sein sollten."
+			]
+		},
+		{
+			"heading": "Was Instagram und TikTok gebracht haben",
+			"text": [
+				"Im ersten Jahr meiner Selbstständigkeit kam ein großer Teil der Aufträge über Social Media. Dann ging es nicht mehr weiter. Die 10.000 Follower, die auf meinem Vision Board standen, habe ich nicht erreicht, obwohl ich alles Mögliche ausprobiert habe.",
+				"Eine Sache habe ich dabei gelernt: Persönliche Videos liefen immer besser als reine Tipps. Und ich selbst schaue am liebsten YouTube."
+			]
+		},
+		{
+			"heading": "Was dich auf dem Kanal erwartet",
+			"text": [
+				"Keine perfekt geskripteten Videos, sondern das, was in meiner Woche passiert ist."
+			],
+			"list": [
+				"Mein Alltag als Unternehmer: Probleme, Lösungen und Herausforderungen",
+				"Wie ich ADHS und Selbstständigkeit unter einen Hut bringe",
+				"Meine Sidequests als Selbstexperiment. In der ersten baue ich ein Videospiel, eine Mischung aus SimCity 2000 und Cities: Skylines 2"
+			]
+		},
+		{
+			"heading": "Vom Handwerksmeister zur Agentur",
+			"text": [
+				"Ich habe zehn Jahre im Handwerk gearbeitet und bin Meister. Websites habe ich nebenher schon immer gebaut, die erste mit elf. Irgendwann habe ich den sicheren Job gekündigt, an der 42 in Heilbronn mit C angefangen und schnell gemerkt, dass mein Ding die Webentwicklung ist.",
+				"Im Juli 2024 habe ich [dbw media](https://dbw-media.de) gegründet. Dazu kommen eigene Plugins wie [Flinkform](https://flinkform.de/) und seit diesem Winter [buchwald.digital](https://buchwald.digital/)."
+			]
+		}
+	]
+}

@@ -115,13 +115,13 @@ function MyApp({ Component, pageProps }) {
 			<GlobalStyle />
 			<Head>
 				<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-				<meta property="og:type" content="website" />
-				<meta property="og:image" content={`${SITE_URL}/og.jpg`} />
-				<meta property="og:image:width" content="1200" />
-				<meta property="og:image:height" content="630" />
-				<meta property="og:image:alt" content="Dennis Buchwald, Gründer von dbw media und buchwald.digital in Heilbronn" />
+				<meta key="og:type" property="og:type" content="website" />
+				<meta key="og:image" property="og:image" content={`${SITE_URL}/og.jpg`} />
+				<meta key="og:image:width" property="og:image:width" content="1200" />
+				<meta key="og:image:height" property="og:image:height" content="630" />
+				<meta key="og:image:alt" property="og:image:alt" content="Dennis Buchwald, Gründer von dbw media und buchwald.digital in Heilbronn" />
 				<meta name="twitter:card" content="summary_large_image" />
-				<meta name="twitter:image" content={`${SITE_URL}/og.jpg`} />
+				<meta key="twitter:image" name="twitter:image" content={`${SITE_URL}/og.jpg`} />
 				<link rel="icon" href="/icon.png" />
 			</Head>
 			<Component {...pageProps} />

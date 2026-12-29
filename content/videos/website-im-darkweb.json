@@ -1,0 +1,65 @@
+{
+	"slug": "website-im-darkweb",
+	"youtubeId": "0dOk40juT-Q",
+	"title": "Ich versuche, eine Website im Darkweb zu veröffentlichen",
+	"published": "2023-09-07",
+	"duration": 585,
+	"topic": "Selbstexperiment",
+	"metaTitle": "Eine eigene Website im Darkweb: mein Selbstexperiment",
+	"metaDescription": "Kann man einfach so eine Website im Darkweb veröffentlichen? Ich habe es mit einem Raspberry Pi zu Hause ausprobiert. So lief das Experiment.",
+	"teaser": "Ein Raspberry Pi, ein bisschen HTML und die Frage: Kann man einfach so im Darkweb online gehen?",
+	"intro": [
+		"Das Darkweb war für mich immer ein Mysterium. Als Webentwickler wollte ich wissen, wie eine Website dort überhaupt hinkommt. Also habe ich es ausprobiert, mit einem Raspberry Pi bei mir zu Hause."
+	],
+	"chapters": [
+		[
+			0,
+			"Intro"
+		],
+		[
+			48,
+			"Vorwort"
+		],
+		[
+			143,
+			"Vorbereitung"
+		],
+		[
+			204,
+			"Durchführung"
+		],
+		[
+			356,
+			"Fazit"
+		]
+	],
+	"sections": [
+		{
+			"heading": "Deep Web oder Darkweb?",
+			"text": [
+				"Beides wird oft verwechselt. Zum Deep Web gehört alles, was keine Suchmaschine findet, zum Beispiel passwortgeschützte Seiten oder private Datenbanken. Das Darkweb ist ein kleiner Teil davon, der für anonymes Surfen gebaut wurde.",
+				"Es zu betreten ist in Deutschland nicht verboten. Ja, es gibt dort illegale Angebote. Aber auch Journalisten, Whistleblower und Menschen in Ländern mit Zensur nutzen es."
+			]
+		},
+		{
+			"heading": "So lief der Versuch",
+			"text": [
+				"Eine genaue Anleitung ist das Video nicht, eher ein Blick über die Schulter:"
+			],
+			"list": [
+				"Raspberry Pi mit dem passenden Betriebssystem aufsetzen",
+				"Eine kleine Website mit HTML, CSS und JavaScript schreiben, samt Gästebuch",
+				"Den Raspberry Pi mit dem Tor-Netzwerk verbinden",
+				"Zwei Zeilen in der Konfiguration aktivieren und neu starten",
+				"Die zugewiesene Onion-Adresse abholen und im Tor Browser öffnen"
+			]
+		},
+		{
+			"heading": "Mein Fazit",
+			"text": [
+				"Ich dachte, das wird viel schwieriger. Am Ende fand ich es fast einfacher, als eine normale Website online zu bringen.",
+				"Die Version im Darkweb lief nur für kurze Zeit. Eine Kopie im normalen Internet kannst du dir [hier ansehen](https://darkweb-website.dennisbuchwald.de/)."
+			]
+		}
+	]
+}

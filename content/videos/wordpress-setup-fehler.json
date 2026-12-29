@@ -1,0 +1,103 @@
+{
+	"slug": "wordpress-setup-fehler",
+	"youtubeId": "XFSnKks2C2s",
+	"title": "Die größten Fehler beim WordPress-Setup und wie du sie vermeidest",
+	"published": "2025-03-09",
+	"duration": 579,
+	"topic": "WordPress",
+	"metaTitle": "WordPress einrichten: 7 Anfängerfehler, die du vermeiden kannst",
+	"metaDescription": "Vom One-Click-Paket bis zur vergessenen Backup-Routine: 7 typische Fehler beim WordPress-Setup und wie du sie gleich am Anfang vermeidest.",
+	"teaser": "Sieben Anfängerfehler vom One-Click-Paket bis zum fehlenden Backup, und wie du es gleich richtig machst.",
+	"intro": [
+		"Du setzt gerade eine Website mit WordPress auf? Dann schau dir vorher diese sieben Fehler an. Ich sehe sie immer wieder, und die meisten sind in ein paar Minuten behoben."
+	],
+	"chapters": [
+		[
+			0,
+			"Intro"
+		],
+		[
+			12,
+			"WordPress nicht richtig installieren"
+		],
+		[
+			92,
+			"Falsche Permalink-Struktur"
+		],
+		[
+			145,
+			"Standard-Admin bleibt"
+		],
+		[
+			212,
+			"Keine Backups"
+		],
+		[
+			263,
+			"Zu viele Plugins"
+		],
+		[
+			358,
+			"Falsches Hosting"
+		],
+		[
+			491,
+			"Keine SEO-Grundlagen"
+		],
+		[
+			561,
+			"Outro"
+		]
+	],
+	"sections": [
+		{
+			"heading": "1. WordPress ungeprüft per One-Click installieren",
+			"text": [
+				"Viele Hoster legen bei der One-Click-Installation Plugins dazu, die du nicht brauchst. Für den Einstieg ist das okay. Schau danach aber gleich unter „Plugins“ nach und lösch, was überflüssig ist.",
+				"Wenn du es dir zutraust, lade WordPress frisch von WordPress.org und installiere es selbst. Dann weißt du genau, was drin ist."
+			]
+		},
+		{
+			"heading": "2. Falsche Permalinks",
+			"text": [
+				"Adressen wie „?p=5“ sehen unprofessionell aus und sagen niemandem etwas. Stell unter „Einstellungen > Permalinks“ auf „Beitragsname“ um. Dann heißt die Seite zum Beispiel „/ueber-uns“. Mach das am Anfang, bevor es Links auf deine Seiten gibt."
+			]
+		},
+		{
+			"heading": "3. Unsicherer Admin-Zugang",
+			"text": [
+				"Der Benutzername „admin“ ist das Erste, was Angreifer ausprobieren. Leg einen eigenen Benutzer an und nimm ein Passwort mit mindestens zwölf Zeichen. Merken musst du es dir nicht, dafür gibt es Passwortmanager."
+			]
+		},
+		{
+			"heading": "4. Keine Backups",
+			"text": [
+				"Ein Serverfehler oder ein Angriff kann deine ganze Website kosten. Prüfe, ob dein Hoster regelmäßig sichert, oder nimm ein Plugin wie UpdraftPlus. Bewahre immer eine Kopie außerhalb des Servers auf und teste einmal, ob sich das Backup wirklich zurückspielen lässt."
+			]
+		},
+		{
+			"heading": "5. Zu viele Plugins",
+			"text": [
+				"Ein paar Plugins gehören dazu. Um die zehn sind für mich noch schlank, bei 20, 30 oder 40 wird es unnötig schwer. Was du nur ausprobiert hast, löschst du danach wieder. Mehr dazu findest du bei meinen [5 Tipps für eine schnellere WordPress-Website](/videos/wordpress-schneller-machen)."
+			]
+		},
+		{
+			"heading": "6. Am Hosting sparen",
+			"text": [
+				"Beim billigsten Paket teilst du dir den Server mit sehr vielen anderen und stößt schnell an Grenzen. Ein guter Hoster ist auf WordPress ausgelegt, lädt schnell und ist erreichbar, wenn etwas klemmt."
+			]
+		},
+		{
+			"heading": "7. Keine SEO-Grundlagen",
+			"text": [
+				"WordPress optimiert deine Website nicht von allein für Google. Diese Punkte gehören an den Anfang:"
+			],
+			"list": [
+				"Unter „Einstellungen > Lesen“ prüfen, dass Suchmaschinen die Website indexieren dürfen",
+				"Ein SEO-Plugin einrichten, ich nutze Rank Math, bekannt ist auch Yoast SEO",
+				"Überschriften sauber gliedern",
+				"Die Website in der Google Search Console anmelden und die Sitemap einreichen"
+			]
+		}
+	]
+}

@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FaInstagram, FaYoutube, FaLinkedinIn, FaPlay } from "react-icons/fa";
 import { apps } from "../appsData";
+import { FeaturedVideo, VideoGrid } from "../videos/VideoCards";
 import { Section, Inner, H2, Lead, Card, TextLink, InlineChip, BdMark } from "./ui";
 
 /* ---------- Über mich ---------- */
@@ -641,77 +642,56 @@ const KitButton = styled.button`
 
 /* ---------- Aktuell ---------- */
 
-const videos = [
-	{
-		title: "Die größten Fehler beim WordPress-Setup",
-		link: "https://www.youtube.com/watch?v=XFSnKks2C2s",
-		thumbnail: "https://img.youtube.com/vi/XFSnKks2C2s/maxresdefault.jpg",
-	},
-	{
-		title: "5 Tipps für eine schnellere WordPress Website",
-		link: "https://www.youtube.com/watch?v=t2APS6l_RzY",
-		thumbnail: "https://img.youtube.com/vi/t2APS6l_RzY/maxresdefault.jpg",
-	},
-	{
-		title: "Selbstexperiment: Eine Website im Darkweb",
-		link: "https://www.youtube.com/watch?v=0dOk40juT-Q",
-		thumbnail: "/YT/Darkweb_Website.png",
-	},
-	{
-		title: "Pokémon Rote Edition von AliExpress",
-		link: "https://www.youtube.com/watch?v=wvlB20Naaqs",
-		thumbnail: "/YT/Pokemon_Aliexpress.png",
-	},
-];
-
 const socials = [
-	{ label: "Instagram", sub: "@dennisbuchwald", href: "https://www.instagram.com/dennisbuchwald/", icon: <FaInstagram /> },
 	{ label: "YouTube", sub: "@dennisbuchwald", href: "https://www.youtube.com/@dennisbuchwald", icon: <FaYoutube /> },
+	{ label: "Instagram", sub: "@dennisbuchwald", href: "https://www.instagram.com/dennisbuchwald/", icon: <FaInstagram /> },
 	{ label: "LinkedIn", sub: "Dennis Buchwald", href: "https://www.linkedin.com/in/dennisbuchwald/", icon: <FaLinkedinIn /> },
 ];
 
-export const Aktuell = () => (
-	<Section id="aktuell">
-		<Inner>
-			<span id="youtube" />
-			<H2>Instagram und YouTube</H2>
-			<Lead>
-				Auf Instagram nehme ich dich mit in meinen Alltag als Unternehmer. Auf
-				YouTube gibt es Videos zu WordPress und ein paar Experimente.
-			</Lead>
-			<SocialRow>
-				{socials.map((s) => (
-					<SocialLink key={s.label} href={s.href} target="_blank" rel="noopener noreferrer">
-						<SocialIcon aria-hidden="true">{s.icon}</SocialIcon>
-						<span>
-							<strong>{s.label}</strong>
-							<em>{s.sub}</em>
-						</span>
-					</SocialLink>
-				))}
-			</SocialRow>
-			<VideoGrid>
-				{videos.map((v) => (
-					<VideoCard key={v.link} href={v.link} target="_blank" rel="noopener noreferrer">
-						<Thumb>
-							<Image
-								src={v.thumbnail}
-								alt=""
-								fill
-								sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 270px"
-								style={{ objectFit: "cover" }}
-							/>
-						</Thumb>
-						<VideoTitle>{v.title}</VideoTitle>
-					</VideoCard>
-				))}
-			</VideoGrid>
-		</Inner>
-	</Section>
-);
+export const Aktuell = ({ videos }) => {
+	const [latest, ...rest] = videos;
+	return (
+		<Section id="aktuell">
+			<Inner>
+				<span id="youtube" />
+				<H2>Jeden Sonntag ein neues Video</H2>
+				<Lead>
+					Auf YouTube zeige ich meinen Alltag als Unternehmer mit ADHS, meine
+					Selbstexperimente und ab und zu WordPress. 52 Videos sind mein Ziel für 2027.
+				</Lead>
+				<FeaturedVideo video={latest} />
+				<VideoGrid videos={rest} />
+				<VideoFooter>
+					<TextLink as={Link} href="/videos">
+						Alle Videos →
+					</TextLink>
+					<SocialRow>
+						{socials.map((s) => (
+							<SocialLink key={s.label} href={s.href} target="_blank" rel="noopener noreferrer">
+								<SocialIcon aria-hidden="true">{s.icon}</SocialIcon>
+								<span>
+									<strong>{s.label}</strong>
+									<em>{s.sub}</em>
+								</span>
+							</SocialLink>
+						))}
+					</SocialRow>
+				</VideoFooter>
+			</Inner>
+		</Section>
+	);
+};
+
+const VideoFooter = styled.div`
+	margin-top: 56px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 28px;
+`;
 
 const SocialRow = styled.div`
-	margin-top: 40px;
 	display: flex;
 	flex-wrap: wrap;
 	gap: 12px;
@@ -756,49 +736,4 @@ const SocialIcon = styled.span`
 	background: #111114;
 	color: #fff;
 	font-size: 17px;
-`;
-
-const VideoGrid = styled.div`
-	margin-top: 32px;
-	display: grid;
-	grid-template-columns: repeat(4, minmax(0, 1fr));
-	gap: 20px;
-
-	@media (max-width: 960px) {
-		grid-template-columns: repeat(2, minmax(0, 1fr));
-	}
-	@media (max-width: 520px) {
-		grid-template-columns: 1fr;
-	}
-`;
-
-const VideoCard = styled.a`
-	text-decoration: none;
-	color: inherit;
-
-	&:hover img {
-		transform: scale(1.02);
-	}
-`;
-
-const Thumb = styled.div`
-	position: relative;
-	aspect-ratio: 16 / 9;
-	border-radius: 18px;
-	overflow: hidden;
-	background: #ececf1;
-	box-shadow: 0 0 0 1px rgba(17, 17, 24, 0.06);
-
-	img {
-		transition: transform 0.3s ease;
-	}
-`;
-
-const VideoTitle = styled.h3`
-	margin: 14px 0 0;
-	font-size: 16px;
-	font-weight: 600;
-	line-height: 1.4;
-	letter-spacing: -0.01em;
-	color: #111114;
 `;

@@ -8,7 +8,7 @@ const links = [
 	{ text: "Firmen", href: "/#firmen" },
 	{ text: "Produkte", href: "/#projekte" },
 	{ text: "Vorträge & Presse", href: "/#presse" },
-	{ text: "Social Media", href: "/#aktuell" },
+	{ text: "Videos", href: "/videos" },
 ];
 
 const GlassNav = () => {

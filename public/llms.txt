@@ -19,6 +19,10 @@ Seine erste Website hat er mit elf Jahren gebaut. Sein Anspruch an Websites: Ein
 - [WP MCP Connector Plus](https://www.dennisbuchwald.de/apps/wp-mcp-connector): Open-Source-Plugin, über das KI-Agenten WordPress-Seiten als Gutenberg-Blockbaum bearbeiten.
 - [Alle Apps & Plugins](https://www.dennisbuchwald.de/apps)
 
+## Videos
+
+- [Alle Videos](https://www.dennisbuchwald.de/videos): Jeden Sonntag ein neues Video über Selbstständigkeit, ADHS und Selbstexperimente, mit Zusammenfassung zum Nachlesen.
+
 ## Bühne und Presse
 
 - WordCamp Wien 2026, 11. April 2026: Talk „Schluss mit ‚Was kostet eine Website?‘ So machst du dich als Dienstleister unvergleichlich“. [Aufzeichnung auf WordPress.tv](https://wordpress.tv/2026/04/27/schluss-mit-was-kostet-eine-website-so-machst-du-dich-als-dienstleister-unvergleichlich/)

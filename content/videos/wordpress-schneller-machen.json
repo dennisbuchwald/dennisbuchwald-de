@@ -1,0 +1,84 @@
+{
+	"slug": "wordpress-schneller-machen",
+	"youtubeId": "t2APS6l_RzY",
+	"title": "5 Tipps, wie du deine WordPress-Website schneller machst",
+	"published": "2025-03-16",
+	"duration": 566,
+	"topic": "WordPress",
+	"metaTitle": "WordPress schneller machen: 5 Tipps aus der Praxis",
+	"metaDescription": "Hosting, Caching, Bilder, Plugins und Datenbank: Mit diesen 5 Tipps lädt deine WordPress-Website schneller. Mit Video und konkreten Plugins.",
+	"teaser": "Hosting, Cache, Bilder, Plugins und Datenbank: hier holst du am meisten Ladezeit raus.",
+	"intro": [
+		"Viele WordPress-Websites laden ewig, und Besucher sind dann schnell wieder weg. Diese fünf Punkte gehe ich bei jeder langsamen Website durch, in genau dieser Reihenfolge."
+	],
+	"chapters": [
+		[
+			0,
+			"Intro"
+		],
+		[
+			23,
+			"Hosting"
+		],
+		[
+			121,
+			"Cache"
+		],
+		[
+			210,
+			"Medien optimieren"
+		],
+		[
+			362,
+			"Plugins"
+		],
+		[
+			488,
+			"Datenbank"
+		],
+		[
+			541,
+			"Outro"
+		]
+	],
+	"sections": [
+		{
+			"heading": "1. Gutes Hosting",
+			"text": [
+				"Das Hosting ist die Substanz deiner Website. Liefert der Server nicht genug Leistung, hilft auch der beste Rest nichts. Ein paar Euro mehr im Monat lohnen sich hier fast immer.",
+				"Oft sind Caching und Backups dann schon dabei, und du sparst dir Premium-Plugins. Achte in Deutschland auch darauf, dass Anbieter und Server zur DSGVO passen. Ich bin mit unseren Kundenseiten bei WP Space."
+			]
+		},
+		{
+			"heading": "2. Caching einschalten",
+			"text": [
+				"Ohne Cache baut WordPress jede Seite bei jedem Aufruf neu zusammen. Mit Cache liegt sie als fertige Datei bereit.",
+				"Meine Empfehlung ist WP Rocket. Es kostet Geld, ist aber leicht zu bedienen. W3 Total Cache gibt es kostenlos, dafür musst du dich mehr einarbeiten. Schau vorher, ob dein Hoster schon ein Caching mitbringt."
+			]
+		},
+		{
+			"heading": "3. Bilder und Medien verkleinern",
+			"text": [
+				"Das größte Element auf einer Seite ist meistens ein zu großes Bild oder ein Video. Drei Dinge helfen:"
+			],
+			"list": [
+				"Moderne Formate wie WebP nutzen, sonst ein JPEG mit gutem Verhältnis aus Qualität und Größe",
+				"Lazy Loading: Bilder laden erst, wenn man zu ihnen scrollt",
+				"Ein Plugin, das Uploads automatisch umwandelt. Ich nutze Imagify, Alternativen sind ShortPixel und Smush"
+			]
+		},
+		{
+			"heading": "4. Weniger Plugins",
+			"text": [
+				"Jedes Plugin kann CSS und JavaScript mitbringen, und jeder Schnipsel kann bremsen. Prüfe regelmäßig, ob du jedes Plugin noch brauchst und ob zwei dasselbe tun, zum Beispiel zwei SEO-Plugins.",
+				"Auch der Editor zählt. Wenn es ein Theme mit Baukasten sein soll, nimm ein leichtes. Kleine Erweiterungen programmierst du am besten selbst, wenn du das kannst."
+			]
+		},
+		{
+			"heading": "5. Datenbank aufräumen",
+			"text": [
+				"Alte Revisionen, Spam-Kommentare und Reste gelöschter Plugins sammeln sich in der Datenbank. Räum sie in regelmäßigen Abständen auf. Ich nutze dafür WP-Optimize, eine Alternative ist Advanced Database Cleaner. Mach vorher ein Backup."
+			]
+		}
+	]
+}

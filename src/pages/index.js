@@ -11,8 +11,13 @@ import {
 } from "../../components/redesign/HomeSections";
 import FinalCTA from "../../components/FinalCTA";
 import Footer from "../../components/Footer";
+import { getVideos, toCard } from "../../lib/videos";
 
-const Home = () => {
+export const getStaticProps = () => ({
+	props: { videos: getVideos().slice(0, 4).map(toCard) },
+});
+
+const Home = ({ videos }) => {
 	return (
 		<div id="top">
 			<Head>
@@ -181,7 +186,7 @@ const Home = () => {
 				<Firmen />
 				<Projekte />
 				<BuehnePresse />
-				<Aktuell />
+				<Aktuell videos={videos} />
 				<FinalCTA />
 			</Main>
 			<Footer />
