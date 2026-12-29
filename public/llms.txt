@@ -19,7 +19,7 @@ Seine erste Website hat er mit elf Jahren gebaut. Sein Anspruch an Websites: Ein
 - [WP MCP Connector Plus](https://www.dennisbuchwald.de/apps/wp-mcp-connector): Open-Source-Plugin, über das KI-Agenten WordPress-Seiten als Gutenberg-Blockbaum bearbeiten.
 - [Alle Apps & Plugins](https://www.dennisbuchwald.de/apps)
 
-## Videos
+## YouTube
 
 - [Alle Videos](https://www.dennisbuchwald.de/videos): Jeden Sonntag ein neues Video über Selbstständigkeit, ADHS und Selbstexperimente, mit Zusammenfassung zum Nachlesen.
 

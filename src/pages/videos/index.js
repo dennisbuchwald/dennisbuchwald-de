@@ -7,7 +7,7 @@ import { FeaturedVideo, VideoGrid } from "../../../components/videos/VideoCards"
 import { SITE_URL, SUBSCRIBE_URL, thumb } from "../../../components/videos/format";
 import { getVideos, toCard } from "../../../lib/videos";
 
-const TITLE = "Videos von Dennis Buchwald: Selbstständigkeit, ADHS und Experimente";
+const TITLE = "YouTube-Kanal von Dennis Buchwald: Selbstständigkeit und ADHS";
 const DESCRIPTION =
 	"Alle YouTube-Videos von Dennis Buchwald zum Ansehen und Nachlesen: Alltag als Unternehmer mit ADHS, Selbstexperimente und WordPress. Jeden Sonntag neu.";
 const URL = `${SITE_URL}/videos`;
@@ -55,7 +55,7 @@ const Videos = ({ videos }) => {
 			<GlassNav />
 			<Main>
 				<Inner>
-					<H1>Videos</H1>
+					<H1>Mein YouTube-Kanal</H1>
 					<Lead>
 						Jeden Sonntag ein neues Video über Selbstständigkeit, ADHS im Alltag und
 						meine Sidequests. Hier kannst du alle ansehen und das Wichtigste nachlesen.

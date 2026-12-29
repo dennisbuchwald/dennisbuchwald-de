@@ -84,7 +84,7 @@ const buildSchema = (video, url) => {
 			"@type": "BreadcrumbList",
 			itemListElement: [
 				{ "@type": "ListItem", position: 1, name: "Start", item: SITE_URL },
-				{ "@type": "ListItem", position: 2, name: "Videos", item: `${SITE_URL}/videos` },
+				{ "@type": "ListItem", position: 2, name: "YouTube", item: `${SITE_URL}/videos` },
 				{ "@type": "ListItem", position: 3, name: video.title, item: url },
 			],
 		},
@@ -137,7 +137,7 @@ const VideoPage = ({ video, more }) => {
 			<GlassNav />
 			<Main>
 				<Inner>
-					<Crumb href="/videos">← Alle Videos</Crumb>
+					<Crumb href="/videos">← Mein YouTube-Kanal</Crumb>
 					<H1>{video.title}</H1>
 					<Meta>
 						{video.topic} · <time dateTime={video.published}>{formatDate(video.published)}</time> ·{" "}

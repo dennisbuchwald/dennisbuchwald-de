@@ -8,7 +8,7 @@ const cols = [
 			{ label: "Über mich", href: "/#about" },
 			{ label: "Produkte", href: "/#projekte" },
 			{ label: "Apps & Plugins", href: "/apps" },
-			{ label: "Videos", href: "/videos" },
+			{ label: "Mein YouTube-Kanal", href: "/videos" },
 			{ label: "Vorträge & Presse", href: "/#presse" },
 		],
 	},
